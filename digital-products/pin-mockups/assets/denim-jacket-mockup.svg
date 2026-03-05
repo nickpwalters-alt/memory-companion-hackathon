@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="3000" height="2000" viewBox="0 0 3000 2000" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background - Denim texture approximation -->
+  <rect width="3000" height="2000" fill="#3D4F6F"/>
+  <rect width="3000" height="2000" fill="url(#denim)" opacity="0.3"/>
+  
+  <defs>
+    <pattern id="denim" patternUnits="userSpaceOnUse" width="4" height="4">
+      <rect width="4" height="4" fill="#3D4F6F"/>
+      <path d="M0,0 L4,4 M4,0 L0,4" stroke="#2A3A4F" stroke-width="0.5"/>
+    </pattern>
+  </defs>
+  
+  <!-- Title -->
+  <text x="1500" y="100" font-family="Arial, sans-serif" font-size="48" fill="#FFFFFF" text-anchor="middle" font-weight="bold">LIFESTYLE MOCKUP - DENIM JACKET</text>
+  <text x="1500" y="160" font-family="Arial, sans-serif" font-size="24" fill="#CCCCCC" text-anchor="middle">Shows scale and real-world application</text>
+  
+  <!-- Jacket outline (simplified) -->
+  <path d="M 800 300 Q 1000 250 1200 280 L 1800 280 Q 2000 250 2200 300 L 2300 500 L 2250 1800 L 750 1800 L 700 500 Z" fill="#4A5F7A" stroke="#2A3A4F" stroke-width="3"/>
+  
+  <!-- Collar -->
+  <path d="M 1200 280 L 1300 450 L 1500 450 L 1700 450 L 1800 280" fill="#3D4F6F" stroke="#2A3A4F" stroke-width="2"/>
+  
+  <!-- Stitching details -->
+  <path d="M 1050 600 L 1050 1200" stroke="#5A6F8A" stroke-width="2" stroke-dasharray="8,4"/>
+  <path d="M 1950 600 L 1950 1200" stroke="#5A6F8A" stroke-width="2" stroke-dasharray="8,4"/>
+  <path d="M 1050 1200 L 1500 1400 L 1950 1200" stroke="#5A6F8A" stroke-width="2" stroke-dasharray="8,4" fill="none"/>
+  
+  <!-- Button -->
+  <circle cx="1500" cy="650" r="35" fill="#2A3A4F" stroke="#1A2A3F" stroke-width="2"/>
+  <circle cx="1500" cy="650" r="25" fill="#3D4F6F"/>
+  <circle cx="1490" cy="645" r="3" fill="#1A2A3F"/>
+  <circle cx="1510" cy="645" r="3" fill="#1A2A3F"/>
+  <circle cx="1490" cy="655" r="3" fill="#1A2A3F"/>
+  <circle cx="1510" cy="655" r="3" fill="#1A2A3F"/>
+  
+  <!-- YOUR PIN DESIGN AREA - Left chest -->
+  <circle cx="1250" cy="550" r="80" fill="#E8E8E8" stroke="#CCCCCC" stroke-width="2"/>
+  
+  <!-- Placeholder for user design -->
+  <rect x="1180" y="480" width="140" height="140" fill="#DDD" stroke="#999" stroke-width="1" stroke-dasharray="5,3"/>
+  <text x="1250" y="550" font-family="Arial, sans-serif" font-size="16" fill="#666" text-anchor="middle">YOUR</text>
+  <text x="1250" y="570" font-family="Arial, sans-serif" font-size="16" fill="#666" text-anchor="middle">PIN</text>
+  
+  <!-- Pin shadow/lift effect -->
+  <ellipse cx="1265" cy="565" rx="75" ry="20" fill="#000000" opacity="0.2"/>
+  
+  <!-- Dimensions indicator -->
+  <text x="2300" y="1900" font-family="Arial, sans-serif" font-size="20" fill="#888" text-anchor="end">Actual lapel position: 3-4 inches from shoulder seam</text>
+  <text x="2300" y="1930" font-family="Arial, sans-serif" font-size="20" fill="#888" text-anchor="end">Replace &lt;rect&gt; at x="1180" y="480" with your &lt;image&gt;</text>
+</svg>

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="2000" height="2000" viewBox="0 0 2000 2000" xmlns="http://www.w3.org/2000/svg">
+  <!-- Fundraiser Guide - Hero Image -->
+  
+  <rect width="2000" height="2000" fill="#1a472a"/>
+  
+  <!-- Title -->
+  <text x="1000" y="150" font-family="Arial, sans-serif" font-size="56" fill="#FFFFFF" text-anchor="middle" font-weight="bold">YOUTH SPORTS</text>
+  <text x="1000" y="230" font-family="Arial, sans-serif" font-size="56" fill="#FFFFFF" text-anchor="middle" font-weight="bold">PIN FUNDRAISER GUIDE</text>
+  <text x="1000" y="310" font-family="Arial, sans-serif" font-size="32" fill="#90EE90" text-anchor="middle">The Complete Playbook for Running a Profitable Pin Fundraiser</text>
+  
+  <!-- Book mockup -->
+  <g transform="translate(500, 400)">
+    <!-- Book cover -->
+    <rect x="0" y="0" width="400" height="520" rx="10" fill="#FFFFFF"/>
+    <rect x="0" y="0" width="400" height="120" rx="10" fill="#2E8B57"/>
+    <text x="200" y="75" font-family="Arial, sans-serif" font-size="28" fill="#FFFFFF" text-anchor="middle" font-weight="bold">FUNDRAISER</text>
+    <text x="200" y="200" font-family="Arial, sans-serif" font-size="48" fill="#1a472a" text-anchor="middle" font-weight="bold">GUIDE</text>
+    
+    <!-- Checkmarks -->
+    <text x="50" y="300" font-family="Arial, sans-serif" font-size="24" fill="#333">✓ 8-Week Timeline</text>
+    <text x="50" y="350" font-family="Arial, sans-serif" font-size="24" fill="#333">✓ Pricing Strategy</text>
+    <text x="50" y="400" font-family="Arial, sans-serif" font-size="24" fill="#333">✓ Email Templates</text>
+    <text x="50" y="450" font-family="Arial, sans-serif" font-size="24" fill="#333">✓ Order Forms</text>
+    
+    <!-- Author -->
+    <text x="200" y="510" font-family="Arial, sans-serif" font-size="16" fill="#666" text-anchor="middle">by The Pin Place</text>
+  </g>
+  
+  <!-- Bonus items -->
+  <g transform="translate(950, 450)">
+    <text x="0" y="0" font-family="Arial, sans-serif" font-size="36" fill="#90EE90" font-weight="bold">BONUS MATERIALS</text>
+    <text x="0" y="60" font-family="Arial, sans-serif" font-size="28" fill="#FFFFFF">📋 Editable Order Form (PDF + Sheets)</text>
+    <text x="0" y="120" font-family="Arial, sans-serif" font-size="28" fill="#FFFFFF">📱 3 Social Media Templates (Canva)</text>
+    <text x="0" y="180" font-family="Arial, sans-serif" font-size="28" fill="#FFFFFF">📧 Email Copy Templates</text>
+    <text x="0" y="240" font-family="Arial, sans-serif" font-size="28" fill="#FFFFFF">📊 Profit Calculator Spreadsheet</text>
+  </g>
+  
+  <!-- Stats/Proof -->
+  <rect x="200" y="1050" width="1600" height="400" rx="30" fill="#FFFFFF" opacity="0.1"/>
+  
+  <text x="500" y="1150" font-family="Arial, sans-serif" font-size="48" fill="#FFD700" text-anchor="middle" font-weight="bold">40-60%</text>
+  <text x="500" y="1210" font-family="Arial, sans-serif" font-size="24" fill="#FFFFFF" text-anchor="middle">Typical Profit Margins</text>
+  
+  <text x="1000" y="1150" font-family="Arial, sans-serif" font-size="48" fill="#FFD700" text-anchor="middle" font-weight="bold">20</text>
+  <text x="1000" y="1210" font-family="Arial, sans-serif" font-size="24" fill="#FFFFFF" text-anchor="middle">Pages of Proven Strategies</text>
+  
+  <text x="1500" y="1150" font-family="Arial, sans-serif" font-size="48" fill="#FFD700" text-anchor="middle" font-weight="bold">100s</text>
+  <text x="1500" y="1210" font-family="Arial, sans-serif" font-size="24" fill="#FFFFFF" text-anchor="middle">Of Teams Using This Method</text>
+  
+  <!-- Who it's for -->
+  <text x="1000" y="1360" font-family="Arial, sans-serif" font-size="28" fill="#90EE90" text-anchor="middle">FOR: Youth Sports • School Boosters • Dance Studios • Gymnastics • Swim Teams</text>
+  
+  <!-- CTA -->
+  <text x="1000" y="1780" font-family="Arial, sans-serif" font-size="40" fill="#FFFFFF" text-anchor="middle" font-weight="bold">INSTANT DOWNLOAD • START YOUR FUNDRAISER TODAY</text>
+</svg>

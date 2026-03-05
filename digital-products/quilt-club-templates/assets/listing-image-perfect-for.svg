@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="2000" height="2000" viewBox="0 0 2000 2000" xmlns="http://www.w3.org/2000/svg">
+  <!-- Quilt Club Bundle - Image 3: Perfect For -->
+  
+  <rect width="2000" height="2000" fill="#1a1a2e"/>
+  
+  <!-- Title -->
+  <text x="1000" y="150" font-family="Arial, sans-serif" font-size="56" fill="#FFFFFF" text-anchor="middle" font-weight="bold">PERFECT FOR</text>
+  
+  <!-- Icons/Groups -->
+  
+  <!-- Quilt Guilds -->
+  <g transform="translate(300, 350)">
+    <circle cx="200" cy="200" r="180" fill="#E74C3C" opacity="0.2"/>
+    <circle cx="200" cy="200" r="150" fill="#E74C3C"/>
+    <text x="200" y="160" font-family="Arial, sans-serif" font-size="72" fill="#FFFFFF" text-anchor="middle">🧵</text>
+    <text x="200" y="270" font-family="Arial, sans-serif" font-size="28" fill="#FFFFFF" text-anchor="middle" font-weight="bold">QUILT GUILDS</text>
+  </g>
+  
+  <!-- Sewing Clubs -->
+  <g transform="translate(900, 350)">
+    <circle cx="200" cy="200" r="180" fill="#3498DB" opacity="0.2"/>
+    <circle cx="200" cy="200" r="150" fill="#3498DB"/>
+    <text x="200" y="160" font-family="Arial, sans-serif" font-size="72" fill="#FFFFFF" text-anchor="middle">✂️</text>
+    <text x="200" y="270" font-family="Arial, sans-serif" font-size="28" fill="#FFFFFF" text-anchor="middle" font-weight="bold">SEWING CLUBS</text>
+  </g>
+  
+  <!-- Fiber Arts -->
+  <g transform="translate(1500, 350)">
+    <circle cx="200" cy="200" r="180" fill="#9B59B6" opacity="0.2"/>
+    <circle cx="200" cy="200" r="150" fill="#9B59B6"/>
+    <text x="200" y="160" font-family="Arial, sans-serif" font-size="72" fill="#FFFFFF" text-anchor="middle">🧶</text>
+    <text x="200" y="270" font-family="Arial, sans-serif" font-size="26" fill="#FFFFFF" text-anchor="middle" font-weight="bold">FIBER ARTS</text>
+    <text x="200" y="300" font-family="Arial, sans-serif" font-size="26" fill="#FFFFFF" text-anchor="middle" font-weight="bold">GROUPS</text>
+  </g>
+  
+  <!-- Features List -->
+  <rect x="300" y="850" width="1400" height="600" rx="30" fill="#16213e"/>
+  
+  <text x="1000" y="950" font-family="Arial, sans-serif" font-size="36" fill="#FFFFFF" text-anchor="middle" font-weight="bold">WHY CLUB OFFICERS LOVE THIS BUNDLE</text>
+  
+  <text x="500" y="1060" font-family="Arial, sans-serif" font-size="28" fill="#AAA" text-anchor="start">✓ Save time on meeting prep</text>
+  <text x="500" y="1120" font-family="Arial, sans-serif" font-size="28" fill="#AAA" text-anchor="start">✓ Keep member info organized</text>
+  <text x="500" y="1180" font-family="Arial, sans-serif" font-size="28" fill="#AAA" text-anchor="start">✓ Track attendance year-round</text>
+  <text x="500" y="1240" font-family="Arial, sans-serif" font-size="28" fill="#AAA" text-anchor="start">✓ Document Show &amp; Tell projects</text>
+  
+  <text x="500" y="1340" font-family="Arial, sans-serif" font-size="28" fill="#AAA" text-anchor="start">✓ Built-in pin order form (The Pin Place)</text>
+  <text x="500" y="1400" font-family="Arial, sans-serif" font-size="28" fill="#AAA" text-anchor="start">✓ Print unlimited copies</text>
+  <text x="500" y="1460" font-family="Arial, sans-serif" font-size="28" fill="#AAA" text-anchor="start">✓ Reuse every year</text>
+  <text x="500" y="1520" font-family="Arial, sans-serif" font-size="28" fill="#AAA" text-anchor="start">✓ Digital fillable option</text>
+  
+  <!-- CTA -->
+  <text x="1000" y="1750" font-family="Arial, sans-serif" font-size="36" fill="#E74C3C" text-anchor="middle" font-weight="bold">INSTANT PDF DOWNLOAD</text>
+</svg>

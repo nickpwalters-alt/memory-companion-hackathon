@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="800" height="400" viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg">
+  <!-- FLX ETC Logo Concept 1: Minimalist Lakes Outline -->
+  
+  <!-- Background (for visibility - would be transparent) -->
+  <rect width="800" height="400" fill="#FFFFFF"/>
+  
+  <!-- The 11 Finger Lakes - stylized outline -->
+  <!-- Main lakes: Seneca, Cayuga, Keuka, Canandaigua, Honeoye, etc. -->
+  <!-- Simplified north-south orientation -->
+  
+  <!-- Lake group - main cluster -->
+  <g transform="translate(150, 100)" fill="none" stroke="#1E3A5F" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Seneca (largest, western) -->
+    <path d="M 20,10 Q 15,60 25,110 Q 35,160 25,200" stroke-width="5"/>
+    
+    <!-- Cayuga (east of Seneca) -->
+    <path d="M 80,15 Q 75,70 85,130 Q 90,170 80,210" stroke-width="5"/>
+    
+    <!-- Keuka (Y-shaped, distinctive) -->
+    <path d="M 140,40 Q 135,80 145,100 Q 160,110 180,95 M 145,100 Q 140,130 145,160" stroke-width="4"/>
+    
+    <!-- Canandaigua -->
+    <path d="M 220,20 Q 215,60 225,100 Q 230,140 220,170" stroke-width="4"/>
+    
+    <!-- Honeoye (small, eastern) -->
+    <path d="M 280,50 Q 275,80 285,110 Q 290,130 280,140" stroke-width="3"/>
+    
+    <!-- Smaller lakes -->
+    <path d="M 330,70 Q 325,90 335,110" stroke-width="2.5"/>
+    <path d="M 370,60 Q 365,85 375,105" stroke-width="2.5"/>
+    <path d="M 410,55 Q 405,80 415,100" stroke-width="2.5"/>
+    <path d="M 450,65 Q 445,90 455,110" stroke-width="2.5"/>
+  </g>
+  
+  <!-- FLX ETC Wordmark -->
+  <text x="520" y="200" font-family="Montserrat, Arial, sans-serif" font-size="120" font-weight="800" fill="#1E3A5F" letter-spacing="-8">FLX</text>
+  <text x="520" y="280" font-family="Montserrat, Arial, sans-serif" font-size="120" font-weight="300" fill="#722F37" letter-spacing="4">ETC</text>
+  
+  <!-- Subtle line separator -->
+  <line x1="520" y1="225" x2="700" y2="225" stroke="#D4A574" stroke-width="2"/>
+  
+  <!-- Tagline -->
+  <text x="610" y="330" font-family="Montserrat, Arial, sans-serif" font-size="16" fill="#666" text-anchor="middle" letter-spacing="2">FINGER LAKES • AND SO ON</text>
+</svg>

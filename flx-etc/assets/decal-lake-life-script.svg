@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="600" height="600" viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg">
+  <!-- "Lake Life" Script Decal -->
+  
+  <rect width="600" height="600" fill="none"/>
+  
+  <!-- Lake script -->
+  <text x="300" y="180" font-family="Brush Script MT, cursive" font-size="120" fill="#1E3A5F" text-anchor="middle" font-style="italic">Lake</text>
+  
+  <!-- LIFE bold -->
+  <text x="300" y="300" font-family="Montserrat, Arial Black, sans-serif" font-size="100" fill="#000000" text-anchor="middle" font-weight="900" letter-spacing="8">LIFE</text>
+  
+  <!-- FLX badge -->
+  <rect x="250" y="340" width="100" height="40" rx="5" fill="#722F37"/>
+  <text x="300" y="368" font-family="Montserrat, Arial, sans-serif" font-size="20" fill="#FFFFFF" text-anchor="middle" font-weight="bold" letter-spacing="2">FLX</text>
+  
+  <!-- Wave decoration -->
+  <path d="M 150,420 Q 200,400 250,420 Q 300,440 350,420 Q 400,400 450,420" 
+        fill="none" stroke="#3498DB" stroke-width="3" stroke-linecap="round"/>
+</svg>

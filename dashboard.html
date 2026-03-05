@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nick's Business Dashboard</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+      min-height: 100vh;
+      color: #e4e4e4;
+      padding: 20px;
+    }
+    .header {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+    .header h1 {
+      font-size: 2.5rem;
+      font-weight: 300;
+      margin-bottom: 5px;
+    }
+    .header .date {
+      color: #888;
+      font-size: 0.9rem;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 20px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    .card {
+      background: rgba(255,255,255,0.05);
+      border-radius: 16px;
+      padding: 24px;
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(255,255,255,0.1);
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 40px rgba(0,0,0,0.3);
+    }
+    .card h2 {
+      font-size: 1.2rem;
+      margin-bottom: 15px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .pin-place { --accent: #ff6b6b; }
+    .roc-mafia { --accent: #4ecdc4; }
+    .camps-roc { --accent: #ffe66d; }
+    .photo { --accent: #a8e6cf; }
+    .card h2::before {
+      content: '';
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--accent);
+      display: inline-block;
+    }
+    .metric {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 12px 0;
+      border-bottom: 1px solid rgba(255,255,255,0.1);
+    }
+    .metric:last-child { border-bottom: none; }
+    .metric-label { color: #888; font-size: 0.9rem; }
+    .metric-value { font-size: 1.4rem; font-weight: 600; color: var(--accent); }
+    .status {
+      display: inline-block;
+      padding: 4px 12px;
+      border-radius: 20px;
+      font-size: 0.75rem;
+      font-weight: 500;
+      text-transform: uppercase;
+    }
+    .status.green { background: rgba(78,205,196,0.2); color: #4ecdc4; }
+    .status.yellow { background: rgba(255,230,109,0.2); color: #ffe66d; }
+    .status.orange { background: rgba(255,107,107,0.2); color: #ff6b6b; }
+    .quick-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 15px;
+    }
+    .quick-links a {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 16px;
+      background: rgba(255,255,255,0.1);
+      color: #e4e4e4;
+      text-decoration: none;
+      border-radius: 8px;
+      font-size: 0.85rem;
+      transition: background 0.2s;
+    }
+    .quick-links a:hover {
+      background: rgba(255,255,255,0.15);
+    }
+    .action-items {
+      list-style: none;
+      margin-top: 10px;
+    }
+    .action-items li {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      padding: 8px 0;
+      border-bottom: 1px solid rgba(255,255,255,0.05);
+    }
+    .action-items li:last-child { border-bottom: none; }
+    .checkbox {
+      width: 18px;
+      height: 18px;
+      border: 2px solid #666;
+      border-radius: 4px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.2s;
+    }
+    .checkbox:hover { border-color: var(--accent); }
+    .checkbox.checked {
+      background: var(--accent);
+      border-color: var(--accent);
+    }
+    .checkbox.checked::after {
+      content: '✓';
+      color: #1a1a2e;
+      font-size: 12px;
+      font-weight: bold;
+    }
+    .action-text { flex: 1; font-size: 0.9rem; }
+    .action-text.done { text-decoration: line-through; opacity: 0.5; }
+    .focus-box {
+      background: linear-gradient(135deg, rgba(255,107,107,0.1), rgba(255,230,109,0.1));
+      border-radius: 12px;
+      padding: 20px;
+      margin-top: 15px;
+    }
+    .focus-box h3 {
+      font-size: 0.9rem;
+      color: #888;
+      margin-bottom: 8px;
+    }
+    .focus-box .big-number {
+      font-size: 3rem;
+      font-weight: 700;
+      background: linear-gradient(135deg, #ff6b6b, #ffe66d);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+    .weather-widget {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 20px;
+      padding: 20px;
+      font-size: 4rem;
+    }
+    .weather-info { text-align: center; }
+    .temp { font-size: 2rem; font-weight: 300; }
+    .condition { color: #888; font-size: 0.9rem; }
+    .footer {
+      text-align: center;
+      margin-top: 40px;
+      color: #666;
+      font-size: 0.8rem;
+    }
+    @media (max-width: 600px) {
+      .header h1 { font-size: 1.8rem; }
+      .card { padding: 16px; }
+      .weather-widget { font-size: 3rem; flex-direction: column; }
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <h1>🚀 Business Command Center</h1>
+    <div class="date" id="currentDate">Loading...</div>
+  </div>
+
+  <div class="grid">
+    <!-- The Pin Place -->
+    <div class="card pin-place">
+      <h2>The Pin Place</h2>
+      <div class="metric">
+        <span class="metric-label">Weekly Orders</span>
+        <span class="metric-value">127</span>
+      </div>
+      <div class="metric">
+        <span class="metric-label">Q1 Pipeline</span>
+        <span class="metric-value">$18.4K</span>
+      </div>
+      <div class="metric">
+        <span class="metric-label">Top Vertical</span>
+        <span class="status green">Quilt Guilds</span>
+      </div>
+      <div class="quick-links">
+        <a href="https://thepinplace.com" target="_blank">🔗 Website</a>
+        <a href="#" onclick="alert('This would open your order dashboard')">📦 Orders</a>
+        <a href="#" onclick="alert('This would open your customer CRM')">👥 Customers</a>
+      </div>
+    </div>
+
+    <!-- ROC MAFIA -->
+    <div class="card roc-mafia">
+      <h2>ROC MAFIA</h2>
+      <div class="metric">
+        <span class="metric-label">Site Visitors</span>
+        <span class="metric-value">342</span>
+      </div>
+      <div class="metric">
+        <span class="metric-label">Conversion</span>
+        <span class="metric-value">1.2%</span>
+      </div>
+      <div class="metric">
+        <span class="metric-label">Status</span>
+        <span class="status yellow">Needs SEO Work</span>
+      </div>
+      <div class="quick-links">
+        <a href="https://rocmafia.com" target="_blank">🔗 Website</a>
+        <a href="#" onclick="alert('This would open Printify dashboard')">🖨️ Printify</a>
+      </div>
+    </div>
+
+    <!-- Camps ROC -->
+    <div class="card camps-roc">
+      <h2>Camps ROC</h2>
+      <div class="metric">
+        <span class="metric-label">Active Listings</span>
+        <span class="metric-value">47</span>
+      </div>
+      <div class="metric">
+        <span class="metric-label">Ad Revenue</span>
+        <span class="metric-value">$2,100/mo</span>
+      </div>
+      <div class="metric">
+        <span class="metric-label">Season</span>
+        <span class="status orange">Pre-Summer</span>
+      </div>
+      <div class="quick-links">
+        <a href="https://campsroc.com" target="_blank">🔗 Website</a>
+        <a href="#" onclick="alert('This would open camp applications')">🏕️ Applications</a>
+      </div>
+    </div>
+
+    <!-- Action Items -->
+    <div class="card" style="--accent: #a855f7;">
+      <h2>🎯 This Week's Moves</h2>
+      <ul class="action-items">
+        <li>
+          <span class="checkbox" onclick="toggleCheck(this)"></span>
+          <span class="action-text">Reach out to 3 new quilt guilds</span>
+        </li>
+        <li>
+          <span class="checkbox" onclick="toggleCheck(this)"></span>
+          <span class="action-text">Review ROC MAFIA site SEO with developer</span>
+        </li>
+        <li>
+          <span class="checkbox" onclick="toggleCheck(this)"></span>
+          <span class="action-text">Pin of the Year campaign mockups</span>
+        </li>
+        <li>
+          <span class="checkbox" onclick="toggleCheck(this)"></span>
+          <span class="action-text">Schedule Camps ROC advertiser renewal calls</span>
+        </li>
+      </ul>
+      <div class="focus-box">
+        <h3>FOCUS METRIC</h3>
+        <div class="big-number" id="focusNumber">127</div>
+        <div style="color: #888; font-size: 0.85rem; margin-top: 5px;">orders to beat last week</div>
+      </div>
+    </div>
+
+    <!-- Weather Widget -->
+    <div class="card" style="--accent: #60a5fa;">
+      <h2>🌤️ Rochester, NY</h2>
+      <div class="weather-widget">
+        <span>☁️</span>
+        <div class="weather-info">
+          <div class="temp">38°F</div>
+          <div class="condition">Partly Cloudy</div>
+        </div>
+      </div>
+      <div style="text-align: center; color: #666; font-size: 0.85rem; margin-top: 10px;">
+        Perfect weather for pin deliveries ☕
+      </div>
+    </div>
+
+    <!-- Quick Stats -->
+    <div class="card" style="--accent: #f472b6;">
+      <h2>📊 At a Glance</h2>
+      <div class="metric">
+        <span class="metric-label">Total Businesses</span>
+        <span class="metric-value">4</span>
+      </div>
+      <div class="metric">
+        <span class="metric-label">Revenue Streams</span>
+        <span class="metric-value">3</span>
+      </div>
+      <div class="metric">
+        <span class="metric-label">Dogs to Pet</span>
+        <span class="metric-value">2 🐕</span>
+      </div>
+      <div style="margin-top: 20px; padding: 15px; background: rgba(255,255,255,0.05); border-radius: 8px; font-size: 0.85rem; color: #888;">
+        <em>"Start slow, build gradually."</em>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>Built by your AI assistant 🤖 | Double-click any card to edit (future feature!)</p>
+  </div>
+
+  <script>
+    // Update date
+    function updateDate() {
+      const options = { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' };
+      document.getElementById('currentDate').textContent = new Date().toLocaleDateString('en-US', options);
+    }
+    updateDate();
+
+    // Toggle checkboxes
+    function toggleCheck(el) {
+      el.classList.toggle('checked');
+      el.nextElementSibling.classList.toggle('done');
+      updateFocus();
+    }
+
+    // Animate focus number
+    function updateFocus() {
+      const checked = document.querySelectorAll('.checkbox.checked').length;
+      const total = document.querySelectorAll('.checkbox').length;
+      if (checked === total) {
+        document.getElementById('focusNumber').textContent = '🎉';
+      }
+    }
+
+    // Make cards clickable for fun
+    document.querySelectorAll('.card').forEach(card => {
+      card.addEventListener('click', function(e) {
+        if (e.target.tagName !== 'A' && !e.target.classList.contains('checkbox')) {
+          this.style.transform = 'scale(0.98)';
+          setTimeout(() => {
+            this.style.transform = '';
+          }, 150);
+        }
+      });
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1200" height="1200" viewBox="0 0 1200 1200" xmlns="http://www.w3.org/2000/svg">
+  <!-- FLX ETC Hat Design -->
+  
+  <rect width="1200" height="1200" fill="#F5F5F5"/>
+  
+  <!-- Hat outline (dad hat style) -->
+  <ellipse cx="600" cy="600" rx="350" ry="200" fill="#FFFFFF" stroke="#DDDDDD" stroke-width="2"/>
+  <path d="M 250,600 Q 250,450 600,450 Q 950,450 950,600" fill="#FFFFFF" stroke="#DDDDDD" stroke-width="2"/>
+  <path d="M 950,600 Q 1050,580 1100,620 Q 1000,650 950,620" fill="#FFFFFF" stroke="#DDDDDD" stroke-width="2"/>
+  
+  <!-- Front logo -->
+  <g transform="translate(600, 580)">
+    <!-- FLX -->
+    <text x="0" y="0" font-family="Montserrat, Arial Black, sans-serif" font-size="60" fill="#1E3A5F" text-anchor="middle" font-weight="900" letter-spacing="-2">FLX</text>
+    
+    <!-- Small line -->
+    <line x1="-40" y1="15" x2="40" y2="15" stroke="#3498DB" stroke-width="2"/>
+    
+    <!-- ETC -->
+    <text x="0" y="45" font-family="Montserrat, Arial, sans-serif" font-size="30" fill="#722F37" text-anchor="middle" font-weight="300" letter-spacing="4">ETC</text>
+  </g>
+  
+  <!-- Notes -->
+  <text x="600" y="1000" font-family="Arial, sans-serif" font-size="14" fill="#999" text-anchor="middle">Embroidery: 2.5" wide • 3 colors • Left panel placement</text>
+</svg>

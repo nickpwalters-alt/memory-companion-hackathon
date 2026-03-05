@@ -1,0 +1,4 @@
+Org Name,Membership,URL,Contact Name,Contact Email / Form,Vertical,Size Category,initial qty interest,date contacted,Date responded to outreach,follow up date,Status,quote sent Y/N,Order Placed Y/N,Reorder potentail Low/med/high,Notes
+Example Quilt Guild,150,https://exampleguild.org,Jane Smith,jane@exampleguild.org,Quilt Guild,Large,100,2026-02-15,2026-02-18,2026-03-01,Responded,FALSE,FALSE,High,Interested in annual pins for their show
+Example Running Club,75,https://runners.org,Mike Johnson,mike@runners.org,Running Club,Medium,50,2026-02-20,,2026-02-27,Contacted,FALSE,FALSE,Medium,Follow up if no response by 27th
+Example Youth League,200,https://youthsports.com,Sarah Davis,form on website,Youth Sports,Large,300,2026-02-10,2026-02-12,2026-03-05,Quoted,TRUE,FALSE,High,Trophy pins for end of season - decision by March

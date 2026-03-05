@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="600" height="600" viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg">
+  <!-- FLX Coordinates Window Decal -->
+  
+  <rect width="600" height="600" fill="none"/>
+  
+  <!-- Outer compass circle -->
+  <circle cx="300" cy="280" r="200" fill="none" stroke="#000000" stroke-width="4"/>
+  <circle cx="300" cy="280" r="190" fill="none" stroke="#000000" stroke-width="1"/>
+  
+  <!-- Compass points -->
+  <path d="M 300,80 L 295,90 M 300,80 L 305,90" stroke="#000000" stroke-width="3"/> <!-- N -->
+  <text x="300" y="70" font-family="Montserrat, Arial, sans-serif" font-size="24" fill="#000000" text-anchor="middle" font-weight="bold">N</text>
+  
+  <path d="M 300,480 L 295,470 M 300,480 L 305,470" stroke="#000000" stroke-width="3"/> <!-- S -->
+  <text x="300" y="505" font-family="Montserrat, Arial, sans-serif" font-size="16" fill="#000000" text-anchor="middle">S</text>
+  
+  <path d="M 100,280 L 110,275 M 100,280 L 110,285" stroke="#000000" stroke-width="3"/> <!-- W -->
+  <text x="85" y="288" font-family="Montserrat, Arial, sans-serif" font-size="16" fill="#000000" text-anchor="middle">W</text>
+  
+  <path d="M 500,280 L 490,275 M 500,280 L 490,285" stroke="#000000" stroke-width="3"/> <!-- E -->
+  <text x="515" y="288" font-family="Montserrat, Arial, sans-serif" font-size="16" fill="#000000" text-anchor="middle">E</text>
+  
+  <!-- Crosshairs -->
+  <line x1="300" y1="100" x2="300" y2="460" stroke="#000000" stroke-width="1" opacity="0.3"/>
+  <line x1="120" y1="280" x2="480" y2="280" stroke="#000000" stroke-width="1" opacity="0.3"/>
+  
+  <!-- Coordinates text - main focus -->
+  <text x="300" y="260" font-family="Montserrat, Arial, sans-serif" font-size="48" fill="#000000" text-anchor="middle" font-weight="300" letter-spacing="4">42.5° N</text>
+  <text x="300" y="315" font-family="Montserrat, Arial, sans-serif" font-size="48" fill="#000000" text-anchor="middle" font-weight="300" letter-spacing="4">76.5° W</text>
+  
+  <!-- FLX brand mark -->
+  <text x="300" y="380" font-family="Montserrat, Arial, sans-serif" font-size="36" fill="#000000" text-anchor="middle" font-weight="800" letter-spacing="6">FLX</text>
+  
+  <!-- Decorative bottom text -->
+  <text x="300" y="450" font-family="Montserrat, Arial, sans-serif" font-size="14" fill="#666666" text-anchor="middle" letter-spacing="6">FINGER LAKES REGION</text>
+  <text x="300" y="475" font-family="Montserrat, Arial, sans-serif" font-size="12" fill="#999999" text-anchor="middle" letter-spacing="4">NEW YORK STATE</text>
+  
+  <!-- Center dot -->
+  <circle cx="300" cy="280" r="4" fill="#000000"/>
+</svg>

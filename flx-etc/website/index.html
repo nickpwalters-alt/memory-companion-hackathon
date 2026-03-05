@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FLX ETC | Finger Lakes Lifestyle</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+        
+        /* Header */
+        header {
+            background: linear-gradient(135deg, #1E3A5F 0%, #2c5282 100%);
+            color: white;
+            padding: 2rem 0;
+            text-align: center;
+        }
+        
+        .logo {
+            font-size: 3rem;
+            font-weight: 900;
+            letter-spacing: -2px;
+        }
+        
+        .logo span {
+            font-weight: 300;
+            color: #D4A574;
+        }
+        
+        .tagline {
+            font-size: 1.1rem;
+            opacity: 0.9;
+            margin-top: 0.5rem;
+            letter-spacing: 2px;
+        }
+        
+        /* Hero */
+        .hero {
+            background: #f8f9fa;
+            padding: 4rem 2rem;
+            text-align: center;
+        }
+        
+        .hero h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            color: #1E3A5F;
+        }
+        
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 600px;
+            margin: 0 auto 2rem;
+            color: #666;
+        }
+        
+        .cta-button {
+            display: inline-block;
+            background: #722F37;
+            color: white;
+            padding: 1rem 2.5rem;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: 600;
+            letter-spacing: 1px;
+            transition: background 0.3s;
+        }
+        
+        .cta-button:hover {
+            background: #8B3A44;
+        }
+        
+        /* Products Preview */
+        .products {
+            padding: 4rem 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .products h2 {
+            text-align: center;
+            font-size: 2rem;
+            margin-bottom: 3rem;
+            color: #1E3A5F;
+        }
+        
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+        }
+        
+        .product-card {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+        
+        .product-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .product-image {
+            height: 250px;
+            background: #f0f0f0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 4rem;
+        }
+        
+        .product-info {
+            padding: 1.5rem;
+        }
+        
+        .product-info h3 {
+            margin-bottom: 0.5rem;
+            color: #1E3A5F;
+        }
+        
+        .product-info p {
+            color: #666;
+            margin-bottom: 1rem;
+        }
+        
+        .price {
+            font-size: 1.3rem;
+            font-weight: 700;
+            color: #722F37;
+        }
+        
+        /* Lakes Section */
+        .lakes {
+            background: #1E3A5F;
+            color: white;
+            padding: 4rem 2rem;
+            text-align: center;
+        }
+        
+        .lakes h2 {
+            font-size: 2rem;
+            margin-bottom: 2rem;
+        }
+        
+        .lake-list {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 1rem;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .lake-tag {
+            background: rgba(255,255,255,0.1);
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+            font-size: 0.9rem;
+        }
+        
+        /* Email Capture */
+        .email-capture {
+            background: #f8f9fa;
+            padding: 4rem 2rem;
+            text-align: center;
+        }
+        
+        .email-capture h2 {
+            margin-bottom: 1rem;
+            color: #1E3A5F;
+        }
+        
+        .email-capture p {
+            margin-bottom: 2rem;
+            color: #666;
+        }
+        
+        .email-form {
+            max-width: 500px;
+            margin: 0 auto;
+            display: flex;
+            gap: 1rem;
+        }
+        
+        .email-form input {
+            flex: 1;
+            padding: 1rem;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-size: 1rem;
+        }
+        
+        .email-form button {
+            background: #722F37;
+            color: white;
+            border: none;
+            padding: 1rem 2rem;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: 600;
+        }
+        
+        /* Footer */
+        footer {
+            background: #222;
+            color: #aaa;
+            padding: 3rem 2rem;
+            text-align: center;
+        }
+        
+        .footer-logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: white;
+            margin-bottom: 1rem;
+        }
+        
+        .social-links {
+            margin: 1.5rem 0;
+        }
+        
+        .social-links a {
+            color: #aaa;
+            text-decoration: none;
+            margin: 0 1rem;
+            font-size: 1.2rem;
+        }
+        
+        .copyright {
+            font-size: 0.9rem;
+            margin-top: 2rem;
+        }
+        
+        /* Mobile */
+        @media (max-width: 600px) {
+            .logo {
+                font-size: 2rem;
+            }
+            
+            .hero h1 {
+                font-size: 1.8rem;
+            }
+            
+            .email-form {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="logo">FLX <span>ETC</span></div>
+        <div class="tagline">FINGER LAKES • AND SO ON</div>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero">
+        <h1>Wear Your Lake Life</h1>
+        <p>Premium apparel and accessories for Finger Lakes locals, weekenders, and anyone who knows that lake life is the best life.</p>
+        <a href="https://etsy.com/shop/flxetc" class="cta-button">SHOP NOW</a>
+    </section>
+
+    <!-- Products -->
+    <section class="products">
+        <h2>Featured Products</h2>
+        <div class="product-grid">
+            <div class="product-card">
+                <div class="product-image">💙</div>
+                <div class="product-info">
+                    <h3>All Lakes Heart Decal</h3>
+                    <p>Show love for all 11 Finger Lakes</p>
+                    <div class="price">$12.99</div>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image">📍</div>
+                <div class="product-info">
+                    <h3>Coordinates Decal</h3>
+                    <p>42.5°N 76.5°W with compass</p>
+                    <div class="price">$11.99</div>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image">👕</div>
+                <div class="product-info">
+                    <h3>FLX ETC Logo Tee</h3>
+                    <p>Premium cotton, unisex fit</p>
+                    <div class="price">$28.00</div>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image">🧢</div>
+                <div class="product-info">
+                    <h3>Embroidered Dad Hat</h3>
+                    <p>Classic style, lake pride</p>
+                    <div class="price">$32.00</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lakes Section -->
+    <section class="lakes">
+        <h2>All 11 Finger Lakes Represented</h2>
+        <div class="lake-list">
+            <span class="lake-tag">Seneca</span>
+            <span class="lake-tag">Cayuga</span>
+            <span class="lake-tag">Keuka</span>
+            <span class="lake-tag">Canandaigua</span>
+            <span class="lake-tag">Honeoye</span>
+            <span class="lake-tag">Conesus</span>
+            <span class="lake-tag">Hemlock</span>
+            <span class="lake-tag">Canadice</span>
+            <span class="lake-tag">Owasco</span>
+            <span class="lake-tag">Skaneateles</span>
+            <span class="lake-tag">Otisco</span>
+        </div>
+    </section>
+
+    <!-- Email Capture -->
+    <section class="email-capture">
+        <h2>Join the FLX ETC Community</h2>
+        <p>Get new releases, local events, and 10% off your first order.</p>
+        <form class="email-form" onsubmit="event.preventDefault(); alert('Thanks for subscribing! (This is a demo)');">
+            <input type="email" placeholder="Enter your email" required>
+            <button type="submit">JOIN</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-logo">FLX ETC</div>
+        <p>Finger Lakes lifestyle brand based in Rochester, NY</p>
+        <div class="social-links">
+            <a href="#">Instagram</a>
+            <a href="#">Facebook</a>
+            <a href="#">Pinterest</a>
+        </div>
+        <p>Part of ETC COLLECTIVE</p>
+        <div class="copyright">
+            © 2024 FLX ETC. All rights reserved.
+        </div>
+    </footer>
+
+</body>
+</html>

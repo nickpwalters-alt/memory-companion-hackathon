@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Pin Place - Quick Pricing Calculator</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+        .calculator {
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            max-width: 500px;
+            width: 100%;
+        }
+        h1 {
+            color: #333;
+            margin-bottom: 10px;
+            font-size: 28px;
+        }
+        .subtitle {
+            color: #666;
+            margin-bottom: 30px;
+            font-size: 14px;
+        }
+        .input-group {
+            margin-bottom: 20px;
+        }
+        label {
+            display: block;
+            margin-bottom: 8px;
+            color: #555;
+            font-weight: 600;
+            font-size: 14px;
+        }
+        input[type="number"], select {
+            width: 100%;
+            padding: 12px 16px;
+            border: 2px solid #e0e0e0;
+            border-radius: 10px;
+            font-size: 16px;
+            transition: border-color 0.3s;
+        }
+        input[type="number"]:focus, select:focus {
+            outline: none;
+            border-color: #667eea;
+        }
+        .checkbox-group {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+        input[type="checkbox"] {
+            width: 20px;
+            height: 20px;
+            cursor: pointer;
+        }
+        .results {
+            background: #f8f9fa;
+            border-radius: 15px;
+            padding: 25px;
+            margin-top: 30px;
+        }
+        .result-row {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 12px;
+            color: #666;
+            font-size: 14px;
+        }
+        .result-row.total {
+            border-top: 2px solid #e0e0e0;
+            padding-top: 15px;
+            margin-top: 15px;
+            font-size: 24px;
+            font-weight: bold;
+            color: #333;
+        }
+        .price-per-pin {
+            color: #667eea;
+            font-weight: bold;
+        }
+        .break-even {
+            background: #e8f5e9;
+            padding: 15px;
+            border-radius: 10px;
+            margin-top: 20px;
+            font-size: 14px;
+        }
+        .break-even strong {
+            color: #2e7d32;
+        }
+    </style>
+</head>
+<body>
+    <div class="calculator">
+        <h1>Pricing Calculator</h1>
+        <p class="subtitle">Quick estimate for enamel pin orders</p>
+
+        <div class="input-group">
+            <label for="quantity">Quantity</label>
+            <input type="number" id="quantity" min="10" value="100" step="10">
+        </div>
+
+        <div class="input-group">
+            <label for="size">Pin Size</label>
+            <select id="size">
+                <option value="0.75">0.75"</option>
+                <option value="1.0" selected>1.0"</option>
+                <option value="1.25">1.25"</option>
+                <option value="1.5">1.5"</option>
+                <option value="1.75">1.75"</option>
+                <option value="2.0">2.0"</option>
+            </select>
+        </div>
+
+        <div class="input-group">
+            <label for="colors"># of Colors</label>
+            <input type="number" id="colors" min="1" max="10" value="3">
+        </div>
+
+        <div class="checkbox-group">
+            <input type="checkbox" id="glitter">
+            <label for="glitter" style="margin-bottom: 0;">Add Glitter / Glow ($0.12/pin)</label>
+        </div>
+
+        <div class="checkbox-group">
+            <input type="checkbox" id="attachment" checked>
+            <label for="attachment" style="margin-bottom: 0;">Butterfly Clutch (included)</label>
+        </div>
+
+        <div class="results">
+            <div class="result-row">
+                <span>Base Cost</span>
+                <span id="baseCost">$0.00</span>
+            </div>
+            <div class="result-row">
+                <span>Size Bonus</span>
+                <span id="sizeCost">$0.00</span>
+            </div>
+            <div class="result-row">
+                <span>Color Upcharge</span>
+                <span id="colorCost">$0.00</span>
+            </div>
+            <div class="result-row">
+                <span>Add-ons</span>
+                <span id="addonCost">$0.00</span>
+            </div>
+            <div class="result-row total">
+                <span>Total Estimate</span>
+                <span id="totalCost">$0.00</span>
+            </div>
+            <div class="result-row">
+                <span>Per Pin</span>
+                <span id="perPin" class="price-per-pin">$0.00</span>
+            </div>
+        </div>
+
+        <div class="break-even">
+            <strong>Suggested Retail:</strong> <span id="retailPrice">$0.00</span> each (2.5x markup)<br>
+            <strong>At $8/pin retail:</strong> Break even after selling <span id="breakEven">0</span> pins
+        </div>
+    </div>
+
+    <script>
+        const quantityEl = document.getElementById('quantity');
+        const sizeEl = document.getElementById('size');
+        const colorsEl = document.getElementById('colors');
+        const glitterEl = document.getElementById('glitter');
+
+        function calculate() {
+            const qty = parseInt(quantityEl.value) || 0;
+            const size = parseFloat(sizeEl.value);
+            const colors = parseInt(colorsEl.value) || 1;
+            const hasGlitter = glitterEl.checked;
+
+            // Base pricing tiers
+            let basePerPin = 2.50;
+            if (qty >= 500) basePerPin = 1.85;
+            else if (qty >= 300) basePerPin = 2.00;
+            else if (qty >= 200) basePerPin = 2.20;
+            else if (qty >= 100) basePerPin = 2.50;
+            else basePerPin = 3.25;
+
+            // Size adjustment
+            let sizeMultiplier = 1;
+            if (size > 1.5) sizeMultiplier = 1.15;
+            else if (size > 1.25) sizeMultiplier = 1.08;
+            else if (size > 1.0) sizeMultiplier = 1.05;
+
+            // Colors over 3
+            const extraColors = Math.max(0, colors - 3);
+            const colorCost = extraColors * 0.15;
+
+            // Add-ons
+            const addonCost = hasGlitter ? 0.12 : 0;
+
+            // Calculations
+            const baseCost = qty * basePerPin;
+            const sizeCost = qty * basePerPin * (sizeMultiplier - 1);
+            const colorTotal = qty * colorCost;
+            const addonTotal = qty * addonCost;
+            const total = baseCost + sizeCost + colorTotal + addonTotal;
+            const perPin = total / qty;
+
+            // Display
+            document.getElementById('baseCost').textContent = '$' + baseCost.toFixed(2);
+            document.getElementById('sizeCost').textContent = '$' + sizeCost.toFixed(2);
+            document.getElementById('colorCost').textContent = '$' + colorTotal.toFixed(2);
+            document.getElementById('addonCost').textContent = '$' + addonTotal.toFixed(2);
+            document.getElementById('totalCost').textContent = '$' + total.toFixed(2);
+            document.getElementById('perPin').textContent = '$' + perPin.toFixed(2);
+
+            // Retail/Break-even
+            const retail = perPin * 2.5;
+            document.getElementById('retailPrice').textContent = '$' + retail.toFixed(2);
+            const breakEven = Math.ceil(total / 8);
+            document.getElementById('breakEven').textContent = breakEven;
+        }
+
+        quantityEl.addEventListener('input', calculate);
+        sizeEl.addEventListener('change', calculate);
+        colorsEl.addEventListener('input', calculate);
+        glitterEl.addEventListener('change', calculate);
+
+        calculate();
+    </script>
+</body>
+</html>

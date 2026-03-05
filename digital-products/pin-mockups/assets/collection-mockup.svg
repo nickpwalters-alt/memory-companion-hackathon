@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="3000" height="2000" viewBox="0 0 3000 2000" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background - textured surface -->
+  <rect width="3000" height="2000" fill="#E8E4DC"/>
+  
+  <!-- Subtle texture -->
+  <rect width="3000" height="2000" fill="url(#noise)" opacity="0.05"/>
+  <defs>
+    <filter id="noise">
+      <feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="4"/>
+    </filter>
+  </defs>
+  
+  <!-- Title -->
+  <text x="1500" y="100" font-family="Arial, sans-serif" font-size="48" fill="#333" text-anchor="middle" font-weight="bold">COLLECTION SHOWCASE</text>
+  <text x="1500" y="160" font-family="Arial, sans-serif" font-size="24" fill="#666" text-anchor="middle">Display multiple pin designs together - perfect for series and variations</text>
+  
+  <!-- Pin 1 - Large, center-left -->
+  <g transform="translate(800, 600)">
+    <ellipse cx="110" cy="135" rx="100" ry="30" fill="#000000" opacity="0.15"/>
+    <circle cx="100" cy="100" r="100" fill="#F5F5F5" stroke="#DDD" stroke-width="2"/>
+    <rect x="40" y="40" width="120" height="120" fill="#E0E0E0" stroke="#BBB" stroke-width="1" stroke-dasharray="5,3"/>
+    <text x="100" y="105" font-family="Arial, sans-serif" font-size="14" fill="#888" text-anchor="middle">PIN 1</text>
+  </g>
+  
+  <!-- Pin 2 - Medium, top right -->
+  <g transform="translate(1400, 500)">
+    <ellipse cx="85" cy="110" rx="75" ry="22" fill="#000000" opacity="0.15"/>
+    <circle cx="75" cy="75" r="75" fill="#F5F5F5" stroke="#DDD" stroke-width="2"/>
+    <rect x="30" y="30" width="90" height="90" fill="#E0E0E0" stroke="#BBB" stroke-width="1" stroke-dasharray="5,3"/>
+    <text x="75" y="80" font-family="Arial, sans-serif" font-size="12" fill="#888" text-anchor="middle">PIN 2</text>
+  </g>
+  
+  <!-- Pin 3 - Small, scattered -->
+  <g transform="translate(1800, 700)">
+    <ellipse cx="60" cy="80" rx="50" ry="15" fill="#000000" opacity="0.15"/>
+    <circle cx="50" cy="50" r="50" fill="#F5F5F5" stroke="#DDD" stroke-width="2"/>
+    <rect x="20" y="20" width="60" height="60" fill="#E0E0E0" stroke="#BBB" stroke-width="1" stroke-dasharray="5,3"/>
+    <text x="50" y="55" font-family="Arial, sans-serif" font-size="10" fill="#888" text-anchor="middle">3</text>
+  </g>
+  
+  <!-- Pin 4 - Large, bottom -->
+  <g transform="translate(1000, 1100)">
+    <ellipse cx="135" cy="155" rx="120" ry="35" fill="#000000" opacity="0.15"/>
+    <circle cx="120" cy="120" r="120" fill="#F5F5F5" stroke="#DDD" stroke-width="2"/>
+    <rect x="50" y="50" width="140" height="140" fill="#E0E0E0" stroke="#BBB" stroke-width="1" stroke-dasharray="5,3"/>
+    <text x="120" y="125" font-family="Arial, sans-serif" font-size="16" fill="#888" text-anchor="middle">PIN 4</text>
+  </g>
+  
+  <!-- Pin 5 - Medium, right -->
+  <g transform="translate(1600, 1000)">
+    <ellipse cx="95" cy="120" rx="85" ry="25" fill="#000000" opacity="0.15"/>
+    <circle cx="85" cy="85" r="85" fill="#F5F5F5" stroke="#DDD" stroke-width="2"/>
+    <rect x="35" y="35" width="100" height="100" fill="#E0E0E0" stroke="#BBB" stroke-width="1" stroke-dasharray="5,3"/>
+    <text x="85" y="90" font-family="Arial, sans-serif" font-size="14" fill="#888" text-anchor="middle">PIN 5</text>
+  </g>
+  
+  <!-- Pin 6 - Small, accent -->
+  <g transform="translate(2100, 900)">
+    <ellipse cx="45" cy="65" rx="35" ry="10" fill="#000000" opacity="0.15"/>
+    <circle cx="35" cy="35" r="35" fill="#F5F5F5" stroke="#DDD" stroke-width="2"/>
+    <rect x="15" y="15" width="40" height="40" fill="#E0E0E0" stroke="#BBB" stroke-width="1" stroke-dasharray="5,3"/>
+    <text x="35" y="40" font-family="Arial, sans-serif" font-size="8" fill="#888" text-anchor="middle">6</text>
+  </g>
+  
+  <!-- Instructions -->
+  <text x="1500" y="1850" font-family="Arial, sans-serif" font-size="20" fill="#888" text-anchor="middle">Replace each &lt;rect&gt; with your &lt;image&gt; tags • Mix sizes for visual interest • Great for showing pin series or color variations</text>
+</svg>

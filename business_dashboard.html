@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nick's Business Dashboard</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        header {
+            text-align: center;
+            color: white;
+            margin-bottom: 30px;
+        }
+        
+        h1 {
+            font-size: 2.5em;
+            margin-bottom: 5px;
+        }
+        
+        .tagline {
+            opacity: 0.9;
+            font-size: 1.1em;
+        }
+        
+        .date {
+            margin-top: 10px;
+            font-size: 0.9em;
+            opacity: 0.7;
+        }
+        
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+        
+        .business-card {
+            background: white;
+            border-radius: 12px;
+            padding: 24px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        
+        .business-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 8px 30px rgba(0,0,0,0.15);
+        }
+        
+        .business-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+        
+        .business-name {
+            font-size: 1.3em;
+            font-weight: 600;
+            color: #333;
+        }
+        
+        .status {
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.75em;
+            font-weight: 600;
+            text-transform: uppercase;
+        }
+        
+        .status.active {
+            background: #d4edda;
+            color: #155724;
+        }
+        
+        .status.growing {
+            background: #fff3cd;
+            color: #856404;
+        }
+        
+        .status.paused {
+            background: #f8d7da;
+            color: #721c24;
+        }
+        
+        .status.personal {
+            background: #d1ecf1;
+            color: #0c5460;
+        }
+        
+        .business-desc {
+            color: #666;
+            font-size: 0.9em;
+            margin-bottom: 15px;
+            line-height: 1.5;
+        }
+        
+        .metric {
+            display: flex;
+            justify-content: space-between;
+            padding: 8px 0;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .metric:last-child {
+            border-bottom: none;
+        }
+        
+        .metric-label {
+            color: #888;
+            font-size: 0.85em;
+        }
+        
+        .metric-value {
+            font-weight: 600;
+            color: #333;
+        }
+        
+        .focus-area {
+            margin-top: 15px;
+            padding: 12px;
+            background: #f8f9fa;
+            border-radius: 8px;
+            border-left: 3px solid #667eea;
+        }
+        
+        .focus-label {
+            font-size: 0.75em;
+            color: #888;
+            text-transform: uppercase;
+            margin-bottom: 5px;
+        }
+        
+        .focus-item {
+            color: #333;
+            font-size: 0.95em;
+        }
+        
+        .quick-actions {
+            margin-top: 15px;
+            display: flex;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+        
+        .btn {
+            padding: 8px 16px;
+            border-radius: 6px;
+            font-size: 0.85em;
+            text-decoration: none;
+            font-weight: 500;
+            transition: background 0.2s;
+        }
+        
+        .btn-primary {
+            background: #667eea;
+            color: white;
+        }
+        
+        .btn-primary:hover {
+            background: #5a67d8;
+        }
+        
+        .btn-secondary {
+            background: #e2e8f0;
+            color: #4a5568;
+        }
+        
+        .btn-secondary:hover {
+            background: #cbd5e0;
+        }
+        
+        .summary-section {
+            background: white;
+            border-radius: 12px;
+            padding: 24px;
+            margin-top: 30px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+        }
+        
+        .summary-title {
+            font-size: 1.3em;
+            font-weight: 600;
+            margin-bottom: 15px;
+            color: #333;
+        }
+        
+        .priority-list {
+            list-style: none;
+        }
+        
+        .priority-list li {
+            padding: 10px 0;
+            border-bottom: 1px solid #eee;
+            display: flex;
+            align-items: center;
+        }
+        
+        .priority-list li:last-child {
+            border-bottom: none;
+        }
+        
+        .priority-number {
+            width: 24px;
+            height: 24px;
+            background: #667eea;
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.8em;
+            font-weight: 600;
+            margin-right: 12px;
+            flex-shrink: 0;
+        }
+        
+        .editable {
+            border: none;
+            background: transparent;
+            font-family: inherit;
+            font-size: inherit;
+            color: inherit;
+            width: 100%;
+            outline: none;
+            padding: 2px;
+        }
+        
+        .editable:focus {
+            background: #fff3cd;
+            border-radius: 4px;
+            padding: 4px 6px;
+        }
+        
+        @media print {
+            body {
+                background: white;
+            }
+            .business-card {
+                box-shadow: none;
+                border: 1px solid #ddd;
+            }
+            .btn {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Nick's Business Dashboard</h1>
+            <p class="tagline">All ventures. One view. Clear priorities.</p>
+            <p class="date" id="currentDate"></p>
+        </header>
+        
+        <div class="grid">
+            <!-- The Pin Place -->
+            <div class="business-card">
+                <div class="business-header">
+                    <div class="business-name">The Pin Place</div>
+                    <span class="status growing">Priority Growth</span>
+                </div>
+                <div class="business-desc">Custom enamel pins since 1977. Family business with repeat buying cycles.</div>
+                <div class="metric">
+                    <span class="metric-label">Top Vertical</span>
+                    <span class="metric-value">Quilt Guilds</span>
+                </div>
+                <div class="metric">
+                    <span class="metric-label">Status</span>
+                    <span class="metric-value">Revenue Generating</span>
+                </div>
+                <div class="focus-area">
+                    <div class="focus-label">Immediate Focus</div>
+                    <input type="text" class="editable focus-item" value="Grow quilt guild reach + cross-sell ROC MAFIA">
+                </div>
+                <div class="quick-actions">
+                    <a href="https://thepinplace.com" target="_blank" class="btn btn-primary">Visit Site</a>
+                    <a href="#" class="btn btn-secondary" onclick="alert('Add task to calendar'); return false;">Schedule Follow-up</a>
+                </div>
+            </div>
+            
+            <!-- ROC MAFIA -->
+            <div class="business-card">
+                <div class="business-header">
+                    <div class="business-name">ROC MAFIA</div>
+                    <span class="status active">Soft Launch</span>
+                </div>
+                <div class="business-desc">Rochester/Bills-inspired apparel. Customizable by city/company/family.</div>
+                <div class="metric">
+                    <span class="metric-label">Fulfillment</span>
+                    <span class="metric-value">Printify (POD)</span>
+                </div>
+                <div class="metric">
+                    <span class="metric-label">Challenge</span>
+                    <span class="metric-value">No Organic Traction</span>
+                </div>
+                <div class="focus-area">
+                    <div class="focus-label">To-Do</div>
+                    <input type="text" class="editable focus-item" value="Site aesthetics, SEO improvements, flow optimization">
+                </div>
+                <div class="quick-actions">
+                    <a href="https://rocmafia.com" target="_blank" class="btn btn-primary">Visit Site</a>
+                    <a href="#" class="btn btn-secondary" onclick="alert('Review SEO checklist'); return false;">SEO Checklist</a>
+                </div>
+            </div>
+            
+            <!-- Nick Walters Photography -->
+            <div class="business-card">
+                <div class="business-header">
+                    <div class="business-name">Photography</div>
+                    <span class="status personal">Personal</span>
+                </div>
+                <div class="business-desc">Creative outlet. Portfolio and personal projects.</div>
+                <div class="metric">
+                    <span class="metric-label">Type</span>
+                    <span class="metric-value">Creative Portfolio</span>
+                </div>
+                <div class="metric">
+                    <span class="metric-label">Status</span>
+                    <span class="metric-value">Active</span>
+                </div>
+                <div class="focus-area">
+                    <div class="focus-label">Notes</div>
+                    <input type="text" class="editable focus-item" value="Update portfolio with recent work">
+                </div>
+                <div class="quick-actions">
+                    <a href="https://nickwalters.com" target="_blank" class="btn btn-primary">Visit Site</a>
+                    <a href="#" class="btn btn-secondary" onclick="alert('Open Lightroom'); return false;">View Projects</a>
+                </div>
+            </div>
+            
+            <!-- Camps ROC -->
+            <div class="business-card">
+                <div class="business-header">
+                    <div class="business-name">Camps ROC</div>
+                    <span class="status growing">Directory</span>
+                </div>
+                <div class="business-desc">Camp directory for Rochester parents. Advertising model.</div>
+                <div class="metric">
+                    <span class="metric-label">Model</span>
+                    <span class="metric-value">Ad Revenue</span>
+                </div>
+                <div class="metric">
+                    <span class="metric-label">Season</span>
+                    <span class="metric-value">Spring/Summer Focus</span>
+                </div>
+                <div class="focus-area">
+                    <div class="focus-label">Opportunity</div>
+                    <input type="text" class="editable focus-item" value="Recruit camp advertisers for summer season">
+                </div>
+                <div class="quick-actions">
+                    <a href="https://campsroc.com" target="_blank" class="btn btn-primary">Visit Site</a>
+                    <a href="#" class="btn btn-secondary" onclick="alert('Draft outreach email'); return false;">Outreach List</a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="summary-section">
+            <h2 class="summary-title">This Week's Priorities</h2>
+            <ol class="priority-list">
+                <li><span class="priority-number">1</span><input type="text" class="editable" value="Score 5 HHA patients with assessment tool (10 min each)"></li>
+                <li><span class="priority-number">2</span><input type="text" class="editable" value="ROC MAFIA: Complete SEO audit and identify 3 quick wins"></li>
+                <li><span class="priority-number">3</span><input type="text" class="editable" value="Pin Place: Draft cross-sell email to existing customers"></li>
+                <li><span class="priority-number">4</span><input type="text" class="editable" value="Camps ROC: Contact 5 potential advertisers"></li>
+                <li><span class="priority-number">5</span><input type="text" class="editable" value="Photography: Select and edit 10 portfolio images"></li>
+            </ol>
+        </div>
+    </div>
+    
+    <script>
+        // Set current date
+        const dateEl = document.getElementById('currentDate');
+        const options = { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' };
+        dateEl.textContent = new Date().toLocaleDateString('en-US', options);
+    </script>
+</body>
+</html>

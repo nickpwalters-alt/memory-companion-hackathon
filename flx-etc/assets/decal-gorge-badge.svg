@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="600" height="600" viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg">
+  <!-- FLX Gorge Badge Window Decal -->
+  
+  <rect width="600" height="600" fill="none"/>
+  
+  <!-- Badge outer shape -->
+  <circle cx="300" cy="300" r="250" fill="none" stroke="#000000" stroke-width="6"/>
+  <circle cx="300" cy="300" r="235" fill="none" stroke="#000000" stroke-width="2"/>
+  
+  <!-- Mountain/gorge silhouette -->
+  <g transform="translate(100, 220)">
+    <!-- Left cliff -->
+    <path d="M 0,180 L 40,80 L 80,160 L 100,120 L 140,200" fill="#000000" stroke="none"/>
+    
+    <!-- Right cliff -->
+    <path d="M 260,200 L 300,100 L 340,140 L 360,60 L 400,180 L 0,180" fill="#000000" stroke="none"/>
+    
+    <!-- Waterfall in center -->
+    <rect x="190" y="100" width="20" height="80" fill="#FFFFFF"/>
+    <path d="M 190,100 L 180,120 L 190,140 L 180,160 L 190,180" fill="#FFFFFF"/>
+    <path d="M 210,100 L 220,120 L 210,140 L 220,160 L 210,180" fill="#FFFFFF"/>
+    
+    <!-- Pool at base -->
+    <ellipse cx="200" cy="185" rx="40" ry="8" fill="#FFFFFF"/>
+  </g>
+  
+  <!-- Top banner text -->
+  <path d="M 150,120 Q 300,100 450,120 L 450,160 Q 300,140 150,160 Z" fill="#000000"/>
+  <text x="300" y="145" font-family="Montserrat, Arial, sans-serif" font-size="20" fill="#FFFFFF" text-anchor="middle" font-weight="bold" letter-spacing="4">FINGER LAKES</text>
+  
+  <!-- Bottom banner text -->
+  <path d="M 150,480 Q 300,460 450,480 L 450,440 Q 300,460 150,440 Z" fill="#000000"/>
+  <text x="300" y="465" font-family="Montserrat, Arial, sans-serif" font-size="20" fill="#FFFFFF" text-anchor="middle" font-weight="bold" letter-spacing="4">GORGE COUNTRY</text>
+  
+  <!-- Center accent -->
+  <text x="300" y="380" font-family="Montserrat, Arial, sans-serif" font-size="72" fill="#000000" text-anchor="middle" font-weight="900">FLX</text>
+  
+  <!-- Decorative stars -->
+  <text x="220" y="130" font-family="Arial, sans-serif" font-size="16" fill="#000000" text-anchor="middle">★</text>
+  <text x="380" y="130" font-family="Arial, sans-serif" font-size="16" fill="#000000" text-anchor="middle">★</text>
+  <text x="220" y="470" font-family="Arial, sans-serif" font-size="16" fill="#000000" text-anchor="middle">★</text>
+  <text x="380" y="470" font-family="Arial, sans-serif" font-size="16" fill="#000000" text-anchor="middle">★</text>
+</svg>

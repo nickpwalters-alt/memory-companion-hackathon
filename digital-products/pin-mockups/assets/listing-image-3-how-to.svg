@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="2000" height="2000" viewBox="0 0 2000 2000" xmlns="http://www.w3.org/2000/svg">
+  <!-- Etsy Listing Image 3: How to Use -->
+  
+  <rect width="2000" height="2000" fill="#1a1a2e"/>
+  
+  <!-- Title -->
+  <text x="1000" y="150" font-family="Arial, sans-serif" font-size="64" fill="#FFFFFF" text-anchor="middle" font-weight="bold">EASY TO USE</text>
+  <text x="1000" y="220" font-family="Arial, sans-serif" font-size="28" fill="#AAA" text-anchor="middle">No design software required - edit in any text editor</text>
+  
+  <!-- Step 1 -->
+  <g transform="translate(200, 350)">
+    <circle cx="100" cy="100" r="100" fill="#667eea"/>
+    <text x="100" y="115" font-family="Arial, sans-serif" font-size="72" fill="#FFFFFF" text-anchor="middle" font-weight="bold">1</text>
+    <text x="100" y="280" font-family="Arial, sans-serif" font-size="28" fill="#FFFFFF" text-anchor="middle" font-weight="bold">OPEN</text>
+    <text x="100" y="330" font-family="Arial, sans-serif" size="22" fill="#AAA" text-anchor="middle">Open SVG in</text>
+    <text x="100" y="365" font-family="Arial, sans-serif" font-size="22" fill="#AAA" text-anchor="middle">Notepad/TextEdit</text>
+  </g>
+  
+  <!-- Arrow -->
+  <text x="520" y="480" font-family="Arial, sans-serif" font-size="60" fill="#667eea" text-anchor="middle">→</text>
+  
+  <!-- Step 2 -->
+  <g transform="translate(620, 350)">
+    <circle cx="100" cy="100" r="100" fill="#764ba2"/>
+    <text x="100" y="115" font-family="Arial, sans-serif" font-size="72" fill="#FFFFFF" text-anchor="middle" font-weight="bold">2</text>
+    <text x="100" y="280" font-family="Arial, sans-serif" font-size="28" fill="#FFFFFF" text-anchor="middle" font-weight="bold">REPLACE</text>
+    <text x="100" y="330" font-family="Arial, sans-serif" font-size="22" fill="#AAA" text-anchor="middle">Find placeholder</text>
+    <text x="100" y="365" font-family="Arial, sans-serif" font-size="22" fill="#AAA" text-anchor="middle">rect element</text>
+  </g>
+  
+  <!-- Arrow -->
+  <text x="940" y="480" font-family="Arial, sans-serif" font-size="60" fill="#764ba2" text-anchor="middle">→</text>
+  
+  <!-- Step 3 -->
+  <g transform="translate(1040, 350)">
+    <circle cx="100" cy="100" r="100" fill="#f093fb"/>
+    <text x="100" y="115" font-family="Arial, sans-serif" font-size="72" fill="#FFFFFF" text-anchor="middle" font-weight="bold">3</text>
+    <text x="100" y="280" font-family="Arial, sans-serif" font-size="28" fill="#FFFFFF" text-anchor="middle" font-weight="bold">INSERT</text>
+    <text x="100" y="330" font-family="Arial, sans-serif" font-size="22" fill="#AAA" text-anchor="middle">Replace with</text>
+    <text x="100" y="365" font-family="Arial, sans-serif" font-size="22" fill="#AAA" text-anchor="middle">your image tag</text>
+  </g>
+  
+  <!-- Arrow -->
+  <text x="1360" y="480" font-family="Arial, sans-serif" font-size="60" fill="#f093fb" text-anchor="middle">→</text>
+  
+  <!-- Step 4 -->
+  <g transform="translate(1460, 350)">
+    <circle cx="100" cy="100" r="100" fill="#4facfe"/>
+    <text x="100" y="115" font-family="Arial, sans-serif" font-size="72" fill="#FFFFFF" text-anchor="middle" font-weight="bold">4</text>
+    <text x="100" y="280" font-family="Arial, sans-serif" font-size="28" fill="#FFFFFF" text-anchor="middle" font-weight="bold">EXPORT</text>
+    <text x="100" y="330" font-family="Arial, sans-serif" font-size="22" fill="#AAA" text-anchor="middle">Save &amp; open in</text>
+    <text x="100" y="365" font-family="Arial, sans-serif" font-size="22" fill="#AAA" text-anchor="middle">browser → PNG</text>
+  </g>
+  
+  <!-- Code example -->
+  <rect x="200" y="850" width="1600" height="600" rx="15" fill="#0d0d1a" stroke="#333" stroke-width="2"/>
+  <text x="250" y="920" font-family="monospace" font-size="24" fill="#66d9ef">&lt;!-- BEFORE: Placeholder --&gt;</text>
+  <text x="250" y="970" font-family="monospace" font-size="24" fill="#f8f8f2">&lt;rect x="1150" y="1150" width="700" height="700"</text>
+  <text x="250" y="1010" font-family="monospace" font-size="24" fill="#f8f8f2">      fill="#DDD" stroke="#999"/&gt;</text>
+  
+  <text x="250" y="1100" font-family="monospace" font-size="24" fill="#a6e22e">&lt;!-- AFTER: Your Design --&gt;</text>
+  <text x="250" y="1150" font-family="monospace" font-size="24" fill="#f8f8f2">&lt;image href="</text>
+  <text x="470" y="1150" font-family="monospace" font-size="24" fill="#fd971f">your-pin-design.png</text>
+  <text x="820" y="1150" font-family="monospace" font-size="24" fill="#f8f8f2">"</text>
+  <text x="250" y="1190" font-family="monospace" font-size="24" fill="#f8f8f2">       x="1150" y="1150" width="700" height="700"/&gt;</text>
+  
+  <text x="250" y="1320" font-family="monospace" font-size="20" fill="#75715e">// That's it! Save and view in any browser, then screenshot or export</text>
+  
+  <!-- Bottom CTA -->
+  <text x="1000" y="1700" font-family="Arial, sans-serif" font-size="32" fill="#FFFFFF" text-anchor="middle">Works on Mac, Windows, and Linux</text>
+  <text x="1000" y="1760" font-family="Arial, sans-serif" size="28" fill="#AAA" text-anchor="middle">No subscriptions • No software to install • Instant download</text>
+</svg>

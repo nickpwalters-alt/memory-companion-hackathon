@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="2000" height="2000" viewBox="0 0 2000 2000" xmlns="http://www.w3.org/2000/svg">
+  <!-- Fundraiser Guide - What's Inside -->
+  
+  <rect width="2000" height="2000" fill="#f8f9fa"/>
+  
+  <!-- Title -->
+  <text x="1000" y="100" font-family="Arial, sans-serif" font-size="56" fill="#333" text-anchor="middle" font-weight="bold">COMPLETE GUIDE CONTENTS</text>
+  <text x="1000" y="170" font-family="Arial, sans-serif" font-size="28" fill="#666" text-anchor="middle">Everything you need from planning to profit</text>
+  
+  <!-- Section 1 -->
+  <g transform="translate(150, 250)">
+    <rect x="0" y="0" width="450" height="300" rx="15" fill="#FFFFFF" stroke="#2E8B57" stroke-width="3"/>
+    <rect x="0" y="0" width="450" height="70" rx="15" fill="#2E8B57"/>
+    <text x="225" y="45" font-family="Arial, sans-serif" font-size="24" fill="#FFFFFF" text-anchor="middle" font-weight="bold">SECTION 1</text>
+    <text x="225" y="120" font-family="Arial, sans-serif" font-size="28" fill="#333" text-anchor="middle" font-weight="bold">Why Pins Work</text>
+    <text x="225" y="170" font-family="Arial, sans-serif" font-size="18" fill="#666" text-anchor="middle">✓ Cost vs. profit analysis</text>
+    <text x="225" y="200" font-family="Arial, sans-serif" font-size="18" fill="#666" text-anchor="middle">✓ Team spirit benefits</text>
+    <text x="225" y="230" font-family="Arial, sans-serif" font-size="18" fill="#666" text-anchor="middle">✓ Collectible appeal</text>
+    <text x="225" y="260" font-family="Arial, sans-serif" font-size="18" fill="#666" text-anchor="middle">✓ Easy storage &amp; shipping</text>
+  </g>
+  
+  <!-- Section 2 -->
+  <g transform="translate(650, 250)">
+    <rect x="0" y="0" width="450" height="300" rx="15" fill="#FFFFFF" stroke="#2E8B57" stroke-width="3"/>
+    <rect x="0" y="0" width="450" height="70" rx="15" fill="#2E8B57"/>
+    <text x="225" y="45" font-family="Arial, sans-serif" font-size="24" fill="#FFFFFF" text-anchor="middle" font-weight="bold">SECTION 2</text>
+    <text x="225" y="120" font-family="Arial, sans-serif" font-size="28" fill="#333" text-anchor="middle" font-weight="bold">8-Week Timeline</text>
+    <text x="225" y="170" font-family="Arial, sans-serif" font-size="18" fill="#666" text-anchor="middle">✓ Week-by-week checklist</text>
+    <text x="225" y="200" font-family="Arial, sans-serif" font-size="18" fill="#666" text-anchor="middle">✓ Pre-order strategy</text>
+    <text x="225" y="230" font-family="Arial, sans-serif" font-size="18" fill="#666" text-anchor="middle">✓ Payment collection tips</text>
+    <text x="225" y="260" font-family="Arial, sans-serif" font-size="18" fill="#666" text-anchor="middle">✓ Distribution planning</text>
+  </g>
+  
+  <!-- Section 3 -->
+  <g transform="translate(1150, 250)">
+    <rect x="0" y="0" width="450" height="300" rx="15" fill="#FFFFFF" stroke="#2E8B57" stroke-width="3"/>
+    <rect x="0" y="0" width="450" height="70" rx="15" fill="#2E8B57"/>
+    <text x="225" y="45" font-family="Arial, sans-serif" font-size="24" fill="#FFFFFF" text-anchor="middle" font-weight="bold">SECTION 3</text>
+    <text x="225" y="120" font-family="Arial, sans-serif" font-size="28" fill="#333" text-anchor="middle" font-weight="bold">Design Decisions</text>
+    <text x="225" y="170" font-family="Arial, sans-serif" font-size="18" fill="#666" text-anchor="middle">✓ Size guide (1" to 2")</text>
+    <text x="225" y="200" font-family="Arial, sans-serif" font-size="18" fill="#666" text-anchor="middle">✓ Plating options</text>
+    <text x="225" y="230" font-family="Arial, sans-serif" font-size="18" fill="#666" text-anchor="middle">✓ Backing card choices</text>
+    <text x="225" y="260" font-family="Arial, sans-serif" font-size="18" fill="#666" text-anchor="middle">✓ Working with designers</text>
+  </g>
+  
+  <!-- Section 4 -->
+  <g transform="translate(150, 600)">
+    <rect x="0" y="0" width="450" height="300" rx="15" fill="#FFFFFF" stroke="#2E8B57" stroke-width="3"/>
+    <rect x="0" y="0" width="450" height="70" rx="15" fill="#2E8B57"/>
+    <text x="225" y="45" font-family="Arial, sans-serif" font-size="24" fill="#FFFFFF" text-anchor="middle" font-weight="bold">SECTION 4</text>
+    <text x="225" y="120" font-family="Arial, sans-serif" font-size="26" fill="#333" text-anchor="middle" font-weight="bold">Pricing &amp; Marketing</text>
+    <text x="225" y="170" font-family="Arial, sans-serif" font-size="18" fill="#666" text-anchor="middle">✓ Cost-based pricing</text>
+    <text x="225" y="200" font-family="Arial, sans-serif" font-size="18" fill="#666" text-anchor="middle">✓ Market-based pricing</text>
+    <text x="225" y="230" font-family="Arial, sans-serif" font-size="18" fill="#666" text-anchor="middle">✓ Email templates</text>
+    <text x="225" y="260" font-family="Arial, sans-serif" font-size="18" fill="#666" text-anchor="middle">✓ Social media graphics</text>
+  </g>
+  
+  <!-- Section 5 -->
+  <g transform="translate(650, 600)">
+    <rect x="0" y="0" width="450" height="300" rx="15" fill="#FFFFFF" stroke="#2E8B57" stroke-width="3"/>
+    <rect x="0" y="0" width="450" height="70" rx="15" fill="#2E8B57"/>
+    <text x="225" y="45" font-family="Arial, sans-serif" font-size="24" fill="#FFFFFF" text-anchor="middle" font-weight="bold">SECTION 5</text>
+    <text x="225" y="120" font-family="Arial, sans-serif" font-size="28" fill="#333" text-anchor="middle" font-weight="bold">Fulfillment</text>
+    <text x="225" y="170" font-family="Arial, sans-serif" font-size="18" fill="#666" text-anchor="middle">✓ Distribution day checklist</text>
+    <text x="225" y="200" font-family="Arial, sans-serif" font-size="18" fill="#666" text-anchor="middle">✓ Handling reorders</text>
+    <text x="225" y="230" font-family="Arial, sans-serif" font-size="18" fill="#666" text-anchor="middle">✓ Year-over-year programs</text>
+    <text x="225" y="260" font-family="Arial, sans-serif" font-size="18" fill="#666" text-anchor="middle">✓ Annual design themes</text>
+  </g>
+  
+  <!-- Bonus Section -->
+  <g transform="translate(1150, 600)">
+    <rect x="0" y="0" width="550" height="300" rx="15" fill="#FFD700" stroke="#FFA500" stroke-width="3"/>
+    <text x="275" y="60" font-family="Arial, sans-serif" font-size="32" fill="#333" text-anchor="middle" font-weight="bold">🎁 BONUS MATERIALS</text>
+    <text x="30" y="130" font-family="Arial, sans-serif" font-size="20" fill="#333">• Editable Order Form (PDF + Google Sheets)</text>
+    <text x="30" y="170" font-family="Arial, sans-serif" font-size="20" fill="#333">• 3 Social Media Templates (Canva links)</text>
+    <text x="30" y="210" font-family="Arial, sans-serif" font-size="20" fill="#333">• Email Copy Templates (ready to send)</text>
+    <text x="30" y="250" font-family="Arial, sans-serif" font-size="20" fill="#333">• Profit Calculator Spreadsheet</text>
+  </g>
+  
+  <!-- Bottom CTA -->
+  <rect x="200" y="1000" width="1600" height="200" rx="20" fill="#2E8B57"/>
+  <text x="1000" y="1100" font-family="Arial, sans-serif" font-size="36" fill="#FFFFFF" text-anchor="middle" font-weight="bold">20-PAGE PDF + ALL BONUS MATERIALS</text>
+  <text x="1000" y="1160" font-family="Arial, sans-serif" font-size="28" fill="#90EE90" text-anchor="middle">Instant Download • Start Your Fundraiser Today</text>
+</svg>

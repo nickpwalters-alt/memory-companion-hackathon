@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="2000" height="2000" viewBox="0 0 2000 2000" xmlns="http://www.w3.org/2000/svg">
+  <!-- Etsy Listing Image: Quilt Club Planning Bundle -->
+  
+  <defs>
+    <linearGradient id="quiltBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffecd2"/>
+      <stop offset="100%" stop-color="#fcb69f"/>
+    </linearGradient>
+  </defs>
+  <rect width="2000" height="2000" fill="url(#quiltBg)"/>
+  
+  <!-- Decorative quilt pattern -->
+  <g opacity="0.1">
+    <rect x="100" y="100" width="200" height="200" fill="#E74C3C"/>
+    <rect x="300" y="100" width="200" height="200" fill="#3498DB"/>
+    <rect x="500" y="100" width="200" height="200" fill="#F39C12"/>
+    <rect x="100" y="300" width="200" height="200" fill="#9B59B6"/>
+    <rect x="300" y="300" width="200" height="200" fill="#1ABC9C"/>
+  </g>
+  
+  <!-- Title -->
+  <text x="1000" y="180" font-family="Arial, sans-serif" font-size="64" fill="#333" text-anchor="middle" font-weight="bold">QUILT CLUB</text>
+  <text x="1000" y="260" font-family="Arial, sans-serif" font-size="64" fill="#333" text-anchor="middle" font-weight="bold">PLANNING BUNDLE</text>
+  <text x="1000" y="340" font-family="Arial, sans-serif" font-size="32" fill="#666" text-anchor="middle">5 Printable Templates for Guild Officers</text>
+  
+  <!-- Preview cards -->
+  
+  <!-- Card 1: Meeting Planner -->
+  <g transform="translate(150, 450)">
+    <rect x="0" y="0" width="360" height="480" rx="15" fill="#FFFFFF" stroke="#DDD" stroke-width="2" transform="rotate(-3, 180, 240)"/>
+    <rect x="0" y="0" width="360" height="80" rx="15" fill="#E74C3C"/>
+    <text x="180" y="50" font-family="Arial, sans-serif" font-size="24" fill="#FFFFFF" text-anchor="middle" font-weight="bold">MEETING PLANNER</text>
+    <text x="30" y="130" font-family="Arial, sans-serif" font-size="16" fill="#666">□ Date/Time</text>
+    <text x="30" y="170" font-family="Arial, sans-serif" font-size="16" fill="#666">□ Location</text>
+    <text x="30" y="210" font-family="Arial, sans-serif" font-size="16" fill="#666">□ Agenda items</text>
+    <text x="30" y="250" font-family="Arial, sans-serif" font-size="16" fill="#666">□ Supplies list</text>
+    <text x="30" y="290" font-family="Arial, sans-serif" font-size="16" fill="#666">□ Notes</text>
+  </g>
+  
+  <!-- Card 2: Member Roster -->
+  <g transform="translate(550, 450)">
+    <rect x="0" y="0" width="360" height="480" rx="15" fill="#FFFFFF" stroke="#DDD" stroke-width="2" transform="rotate(2, 180, 240)"/>
+    <rect x="0" y="0" width="360" height="80" rx="15" fill="#3498DB"/>
+    <text x="180" y="50" font-family="Arial, sans-serif" font-size="24" fill="#FFFFFF" text-anchor="middle" font-weight="bold">MEMBER ROSTER</text>
+    <text x="30" y="130" font-family="Arial, sans-serif" font-size="14" fill="#666">Name | Phone | Email</text>
+    <line x1="30" y1="145" x2="330" y2="145" stroke="#DDD" stroke-width="1"/>
+    <text x="30" y="175" font-family="Arial, sans-serif" font-size="12" fill="#999">_________________</text>
+    <text x="30" y="210" font-family="Arial, sans-serif" font-size="12" fill="#999">_________________</text>
+    <text x="30" y="245" font-family="Arial, sans-serif" font-size="12" fill="#999">_________________</text>
+    <text x="30" y="280" font-family="Arial, sans-serif" font-size="12" fill="#999">_________________</text>
+  </g>
+  
+  <!-- Card 3: Attendance Tracker -->
+  <g transform="translate(950, 450)">
+    <rect x="0" y="0" width="360" height="480" rx="15" fill="#FFFFFF" stroke="#DDD" stroke-width="2" transform="rotate(-1, 180, 240)"/>
+    <rect x="0" y="0" width="360" height="80" rx="15" fill="#1ABC9C"/>
+    <text x="180" y="50" font-family="Arial, sans-serif" font-size="22" fill="#FFFFFF" text-anchor="middle" font-weight="bold">ATTENDANCE TRACKER</text>
+    <text x="30" y="130" font-family="Arial, sans-serif" font-size="14" fill="#666">12-Month Tracker</text>
+    <rect x="30" y="150" width="30" height="30" fill="#F0F0F0" stroke="#DDD"/>
+    <rect x="65" y="150" width="30" height="30" fill="#F0F0F0" stroke="#DDD"/>
+    <rect x="100" y="150" width="30" height="30" fill="#F0F0F0" stroke="#DDD"/>
+    <rect x="135" y="150" width="30" height="30" fill="#1ABC9C"/>
+    <text x="180" y="210" font-family="Arial, sans-serif" font-size="12" fill="#999">Track meetings all year</text>
+  </g>
+  
+  <!-- Card 4: Show & Tell -->
+  <g transform="translate(1350, 450)">
+    <rect x="0" y="0" width="360" height="480" rx="15" fill="#FFFFFF" stroke="#DDD" stroke-width="2" transform="rotate(3, 180, 240)"/>
+    <rect x="0" y="0" width="360" height="80" rx="15" fill="#9B59B6"/>
+    <text x="180" y="50" font-family="Arial, sans-serif" font-size="24" fill="#FFFFFF" text-anchor="middle" font-weight="bold">SHOW &amp; TELL LOG</text>
+    <text x="30" y="130" font-family="Arial, sans-serif" font-size="14" fill="#666">Date • Member • Project</text>
+    <text x="30" y="170" font-family="Arial, sans-serif" font-size="12" fill="#999">01/15 - Sarah - Star Quilt</text>
+    <text x="30" y="200" font-family="Arial, sans-serif" font-size="12" fill="#999">02/01 - Mary - Log Cabin</text>
+  </g>
+  
+  <!-- Card 5: Pin Order Form (connects to The Pin Place) -->
+  <g transform="translate(750, 1000)">
+    <rect x="0" y="0" width="500" height="200" rx="15" fill="#FFFFFF" stroke="#E74C3C" stroke-width="3"/>
+    <rect x="0" y="0" width="500" height="60" rx="15" fill="#E74C3C"/>
+    <text x="250" y="40" font-family="Arial, sans-serif" font-size="22" fill="#FFFFFF" text-anchor="middle" font-weight="bold">CUSTOM PIN ORDER FORM</text>
+    <text x="250" y="110" font-family="Arial, sans-serif" font-size="16" fill="#666" text-anchor="middle">Built-in order form for</text>
+    <text x="250" y="140" font-family="Arial, sans-serif" font-size="16" fill="#666" text-anchor="middle">The Pin Place</text>
+    <text x="250" y="180" font-family="Arial, sans-serif" font-size="14" fill="#E74C3C" text-anchor="middle">thepinplace.com</text>
+  </g>
+  
+  <!-- Features -->
+  <rect x="300" y="1300" width="1400" height="250" rx="20" fill="#FFFFFF" opacity="0.9"/>
+  <text x="1000" y="1380" font-family="Arial, sans-serif" font-size="32" fill="#333" text-anchor="middle" font-weight="bold">INSTANT PDF DOWNLOAD</text>
+  <text x="1000" y="1450" font-family="Arial, sans-serif" font-size="24" fill="#666" text-anchor="middle">Print unlimited copies • US Letter 8.5"×11" • Digital fillable option</text>
+  <text x="1000" y="1500" font-family="Arial, sans-serif" font-size="24" fill="#666" text-anchor="middle">Perfect for quilt guilds, sewing clubs, and fiber arts groups</text>
+</svg>

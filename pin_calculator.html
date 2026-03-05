@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Pin Place - Profit Calculator</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        }
+        body {
+            max-width: 500px;
+            margin: 40px auto;
+            padding: 20px;
+            background: #f5f5f5;
+        }
+        .container {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            margin: 0 0 5px 0;
+            color: #333;
+            font-size: 24px;
+        }
+        .subtitle {
+            color: #666;
+            font-size: 14px;
+            margin-bottom: 25px;
+        }
+        .input-group {
+            margin-bottom: 20px;
+        }
+        label {
+            display: block;
+            margin-bottom: 5px;
+            color: #555;
+            font-size: 14px;
+            font-weight: 500;
+        }
+        input {
+            width: 100%;
+            padding: 12px;
+            border: 2px solid #e0e0e0;
+            border-radius: 8px;
+            font-size: 16px;
+            transition: border-color 0.2s;
+        }
+        input:focus {
+            outline: none;
+            border-color: #4CAF50;
+        }
+        .results {
+            margin-top: 25px;
+            padding: 20px;
+            background: #f8f9fa;
+            border-radius: 8px;
+        }
+        .result-row {
+            display: flex;
+            justify-content: space-between;
+            padding: 10px 0;
+            border-bottom: 1px solid #e0e0e0;
+        }
+        .result-row:last-child {
+            border-bottom: none;
+        }
+        .result-label {
+            color: #666;
+        }
+        .result-value {
+            font-weight: 600;
+            font-size: 18px;
+        }
+        .good { color: #4CAF50; }
+        .warning { color: #FF9800; }
+        .danger { color: #f44336; }
+        .break-even {
+            margin-top: 15px;
+            padding-top: 15px;
+            border-top: 2px solid #e0e0e0;
+            font-size: 14px;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>The Pin Place</h1>
+        <div class="subtitle">Custom Pin Profit Calculator</div>
+
+        <div class="input-group">
+            <label>Quantity</label>
+            <input type="number" id="quantity" value="100" min="1">
+        </div>
+
+        <div class="input-group">
+            <label>Cost Per Pin ($)</label>
+            <input type="number" id="unitCost" value="2.50" min="0" step="0.01">
+        </div>
+
+        <div class="input-group">
+            <label>Selling Price Per Pin ($)</label>
+            <input type="number" id="sellingPrice" value="5.00" min="0" step="0.01">
+        </div>
+
+        <div class="input-group">
+            <label>Shipping Cost ($)</label>
+            <input type="number" id="shipping" value="15.00" min="0" step="0.01">
+        </div>
+
+        <div class="results">
+            <div class="result-row">
+                <span class="result-label">Total Revenue</span>
+                <span class="result-value" id="revenue">$500.00</span>
+            </div>
+            <div class="result-row">
+                <span class="result-label">Total Cost</span>
+                <span class="result-value" id="totalCost">$265.00</span>
+            </div>
+            <div class="result-row">
+                <span class="result-label">Total Profit</span>
+                <span class="result-value" id="totalProfit">$235.00</span>
+            </div>
+            <div class="result-row">
+                <span class="result-label">Profit Margin</span>
+                <span class="result-value" id="margin">47.0%</span>
+            </div>
+            <div class="result-row">
+                <span class="result-label">Profit Per Pin</span>
+                <span class="result-value" id="profitPerPin">$2.35</span>
+            </div>
+            <div class="break-even" id="breakEven">
+                Break-even price: $2.65 per pin
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function calculate() {
+            const qty = parseFloat(document.getElementById('quantity').value) || 0;
+            const cost = parseFloat(document.getElementById('unitCost').value) || 0;
+            const price = parseFloat(document.getElementById('sellingPrice').value) || 0;
+            const shipping = parseFloat(document.getElementById('shipping').value) || 0;
+
+            const revenue = qty * price;
+            const totalCost = (qty * cost) + shipping;
+            const profit = revenue - totalCost;
+            const margin = revenue > 0 ? (profit / revenue) * 100 : 0;
+            const profitPerPin = qty > 0 ? profit / qty : 0;
+            const breakEven = qty > 0 ? (totalCost / qty) : 0;
+
+            document.getElementById('revenue').textContent = '$' + revenue.toFixed(2);
+            document.getElementById('totalCost').textContent = '$' + totalCost.toFixed(2);
+            
+            const profitEl = document.getElementById('totalProfit');
+            profitEl.textContent = '$' + profit.toFixed(2);
+            profitEl.className = 'result-value ' + (profit >= 0 ? 'good' : 'danger');
+
+            const marginEl = document.getElementById('margin');
+            marginEl.textContent = margin.toFixed(1) + '%';
+            marginEl.className = 'result-value ' + (margin >= 40 ? 'good' : margin >= 20 ? 'warning' : 'danger');
+
+            document.getElementById('profitPerPin').textContent = '$' + profitPerPin.toFixed(2);
+            document.getElementById('breakEven').textContent = 'Break-even price: $' + breakEven.toFixed(2) + ' per pin';
+        }
+
+        // Calculate on load and on any input change
+        document.querySelectorAll('input').forEach(input => {
+            input.addEventListener('input', calculate);
+        });
+
+        calculate();
+    </script>
+</body>
+</html>

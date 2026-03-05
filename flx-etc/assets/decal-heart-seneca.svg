@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="600" height="600" viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg">
+  <!-- Seneca Lake Heart -->
+  
+  <rect width="600" height="600" fill="none"/>
+  
+  <!-- Heart outline -->
+  <path d="M 300,80 
+           C 300,80 150,-20 80,100 
+           C 10,220 150,380 300,540 
+           C 450,380 590,220 520,100 
+           C 450,-20 300,80 300,80 Z" 
+        fill="none" stroke="#722F37" stroke-width="8"/>
+  
+  <!-- Seneca Lake (largest, westernmost) -->
+  <g transform="translate(200, 150)">
+    <path d="M 100,20 
+             Q 50,100 80,200 
+             Q 110,300 90,380 
+             Q 120,400 150,380 
+             Q 170,300 170,200 
+             Q 200,100 150,20 
+             Q 125,10 100,20 Z" 
+          fill="none" stroke="#722F37" stroke-width="12" stroke-linecap="round"/>
+    
+    <!-- Lake water fill -->
+    <path d="M 100,20 
+             Q 50,100 80,200 
+             Q 110,300 90,380 
+             Q 120,400 150,380 
+             Q 170,300 170,200 
+             Q 200,100 150,20 
+             Q 125,10 100,20 Z" 
+          fill="#722F37" opacity="0.1"/>
+  </g>
+  
+  <!-- Seneca label -->
+  <text x="300" y="460" font-family="Montserrat, Arial, sans-serif" size="56" fill="#722F37" text-anchor="middle" font-weight="800" letter-spacing="4">SENECA</text>
+  <text x="300" y="505" font-family="Montserrat, Arial, sans-serif" font-size="16" fill="#666" text-anchor="middle" letter-spacing="6">QUEEN OF THE FINGER LAKES</text>
+  
+  <!-- Small heart -->
+  <path d="M 360,120 C 360,120 355,110 350,115 C 345,120 350,130 360,140 C 370,130 375,120 370,115 C 365,110 360,120 360,120" fill="#E74C3C"/>
+</svg>

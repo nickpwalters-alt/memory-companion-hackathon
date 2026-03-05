@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="600" height="600" viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg">
+  <!-- Honeoye Lake Heart -->
+  
+  <rect width="600" height="600" fill="none"/>
+  
+  <!-- Heart outline -->
+  <path d="M 300,80 
+           C 300,80 150,-20 80,100 
+           C 10,220 150,380 300,540 
+           C 450,380 590,220 520,100 
+           C 450,-20 300,80 300,80 Z" 
+        fill="none" stroke="#E67E22" stroke-width="8"/>
+  
+  <!-- Honeoye Lake (smallest of the big 5) -->
+  <g transform="translate(220, 180)">
+    <path d="M 80,60 
+             Q 60,120 75,180 
+             Q 85,230 80,260 
+             Q 105,275 130,260 
+             Q 125,210 130,180 
+             Q 140,120 110,60 
+             Q 95,50 80,60 Z" 
+          fill="none" stroke="#E67E22" stroke-width="10" stroke-linecap="round"/>
+    
+    <!-- Lake fill -->
+    <path d="M 80,60 
+             Q 60,120 75,180 
+             Q 85,230 80,260 
+             Q 105,275 130,260 
+             Q 125,210 130,180 
+             Q 140,120 110,60 
+             Q 95,50 80,60 Z" 
+          fill="#E67E22" opacity="0.1"/>
+  </g>
+  
+  <!-- Honeoye label -->
+  <text x="300" y="460" font-family="Montserrat, Arial, sans-serif" font-size="52" fill="#E67E22" text-anchor="middle" font-weight="800" letter-spacing="4">HONEOYE</text>
+  <text x="300" y="505" font-family="Montserrat, Arial, sans-serif" font-size="16" fill="#666" text-anchor="middle" letter-spacing="6">WHERE IT FINGERS</text>
+  
+  <!-- Small heart -->
+  <path d="M 340,140 C 340,140 335,130 330,135 C 325,140 330,150 340,160 C 350,150 355,140 350,135 C 345,130 340,140 340,140" fill="#E74C3C"/>
+</svg>

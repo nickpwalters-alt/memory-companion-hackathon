@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="3000" height="2000" viewBox="0 0 3000 2000" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background - Outdoor/Active vibe -->
+  <rect width="3000" height="2000" fill="#5B7B6F"/>
+  
+  <!-- Title -->
+  <text x="1500" y="100" font-family="Arial, sans-serif" font-size="48" fill="#FFFFFF" text-anchor="middle" font-weight="bold">ACTIVE LIFESTYLE - BACKPACK</text>
+  <text x="1500" y="160" font-family="Arial, sans-serif" font-size="24" fill="#DDDDDD" text-anchor="middle">Perfect for sports teams, youth clubs, and outdoor enthusiasts</text>
+  
+  <!-- Backpack main body -->
+  <rect x="1000" y="400" width="1000" height="1000" rx="50" fill="#2C3E50" stroke="#1A252F" stroke-width="3"/>
+  
+  <!-- Backpack top flap -->
+  <path d="M 1000 450 L 1000 300 L 2000 300 L 2000 450" fill="#34495E" stroke="#1A252F" stroke-width="3"/>
+  <rect x="1050" y="320" width="900" height="100" rx="20" fill="#3D566E"/>
+  
+  <!-- Front pocket -->
+  <rect x="1100" y="600" width="800" height="400" rx="30" fill="#34495E" stroke="#2C3E50" stroke-width="2"/>
+  
+  <!-- Zipper details -->
+  <line x1="1100" y1="620" x2="1900" y2="620" stroke="#5D6D7E" stroke-width="4" stroke-dasharray="8,4"/>
+  <line x1="1120" y1="500" x2="1880" y2="500" stroke="#5D6D7E" stroke-width="4" stroke-dasharray="8,4"/>
+  
+  <!-- Shoulder strap (partial) -->
+  <path d="M 1000 400 Q 850 500 800 800" stroke="#2C3E50" stroke-width="80" fill="none" stroke-linecap="round"/>
+  <path d="M 2000 400 Q 2150 500 2200 800" stroke="#2C3E50" stroke-width="80" fill="none" stroke-linecap="round"/>
+  
+  <!-- YOUR PIN DESIGN AREA - On front pocket -->
+  <circle cx="1300" cy="800" r="70" fill="#E8E8E8" stroke="#CCCCCC" stroke-width="2"/>
+  
+  <!-- Placeholder -->
+  <rect x="1240" y="740" width="120" height="120" fill="#DDD" stroke="#999" stroke-width="1" stroke-dasharray="5,3"/>
+  <text x="1300" y="800" font-family="Arial, sans-serif" font-size="14" fill="#666" text-anchor="middle">PIN</text>
+  <text x="1300" y="820" font-family="Arial, sans-serif" font-size="12" fill="#888" text-anchor="middle">HERE</text>
+  
+  <!-- Alternative position - On strap -->
+  <circle cx="850" cy="650" r="60" fill="#E8E8E8" stroke="#CCCCCC" stroke-width="2"/>
+  <rect x="800" y="600" width="100" height="100" fill="#DDD" stroke="#999" stroke-width="1" stroke-dasharray="5,3"/>
+  <text x="850" y="650" font-family="Arial, sans-serif" font-size="12" fill="#666" text-anchor="middle">ALT</text>
+  
+  <!-- Pin shadows -->
+  <ellipse cx="1315" cy="815" rx="65" ry="15" fill="#000000" opacity="0.3"/>
+  <ellipse cx="865" cy="665" rx="55" ry="12" fill="#000000" opacity="0.3"/>
+  
+  <!-- Instructions -->
+  <text x="1500" y="1850" font-family="Arial, sans-serif" font-size="20" fill="#CCCCCC" text-anchor="middle">Replace &lt;rect&gt; elements with &lt;image href="your-design.png"&gt; tags • Coordinates: Front pocket or strap</text>
+</svg>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="3000" height="3000" viewBox="0 0 3000 3000" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="3000" height="3000" fill="#F8F8F8"/>
+  
+  <!-- Title -->
+  <text x="1500" y="200" font-family="Arial, sans-serif" font-size="48" fill="#333" text-anchor="middle" font-weight="bold">SINGLE PIN MOCKUP</text>
+  <text x="1500" y="260" font-family="Arial, sans-serif" font-size="28" fill="#666" text-anchor="middle">Replace contents of &lt;image&gt; tag with your design (400x400px recommended)</text>
+  
+  <!-- Shadow -->
+  <circle cx="1520" cy="1520" r="220" fill="#000000" opacity="0.15"/>
+  
+  <!-- Pin backing circle -->
+  <circle cx="1500" cy="1500" r="220" fill="#E8E8E8" stroke="#CCCCCC" stroke-width="2"/>
+  
+  <!-- YOUR DESIGN GOES HERE - Replace the placeholder rect with your image -->
+  <!-- Example: <image href="your-design.png" x="1150" y="1150" width="700" height="700" /> -->
+  <rect x="1150" y="1150" width="700" height="700" fill="#DDD" stroke="#999" stroke-width="2" stroke-dasharray="10,5"/>
+  <text x="1500" y="1480" font-family="Arial, sans-serif" font-size="32" fill="#666" text-anchor="middle">YOUR PIN</text>
+  <text x="1500" y="1530" font-family="Arial, sans-serif" font-size="24" fill="#999" text-anchor="middle">DESIGN HERE</text>
+  <text x="1500" y="1580" font-family="Arial, sans-serif" font-size="20" fill="#AAA" text-anchor="middle">(700x700px)</text>
+  
+  <!-- Pin post/backing (visible edge) -->
+  <circle cx="1730" cy="1270" r="30" fill="#C0C0C0"/>
+  <rect x="1715" y="1255" width="30" height="30" fill="#A0A0A0"/>
+  
+  <!-- Usage note -->
+  <text x="1500" y="2800" font-family="Arial, sans-serif" font-size="24" fill="#999" text-anchor="middle">Export as PNG: 3000x3000px • Perfect for: Product listings, catalogs, presentations</text>
+</svg>

@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="2000" height="2000" viewBox="0 0 2000 2000" xmlns="http://www.w3.org/2000/svg">
+  <!-- Quilt Club Bundle - Image 2: What's Inside -->
+  
+  <rect width="2000" height="2000" fill="#FFF9F5"/>
+  
+  <!-- Title -->
+  <text x="1000" y="120" font-family="Arial, sans-serif" font-size="56" fill="#333" text-anchor="middle" font-weight="bold">5 PRINTABLE TEMPLATES</text>
+  <text x="1000" y="190" font-family="Arial, sans-serif" font-size="28" fill="#666" text-anchor="middle">Everything a quilt guild officer needs to stay organized</text>
+  
+  <!-- 5 Template Previews in Grid -->
+  
+  <!-- Template 1 -->
+  <g transform="translate(200, 280)">
+    <rect x="0" y="0" width="500" height="350" rx="10" fill="#FFFFFF" stroke="#E74C3C" stroke-width="3"/>
+    <rect x="0" y="0" width="500" height="60" rx="10" fill="#E74C3C"/>
+    <text x="250" y="40" font-family="Arial, sans-serif" font-size="22" fill="#FFFFFF" text-anchor="middle" font-weight="bold">1. MEETING PLANNER</text>
+    <text x="30" y="110" font-family="Arial, sans-serif" font-size="16" fill="#555">□ Meeting date &amp; time</text>
+    <text x="30" y="150" font-family="Arial, sans-serif" font-size="16" fill="#555">□ Location</text>
+    <text x="30" y="190" font-family="Arial, sans-serif" font-size="16" fill="#555">□ Agenda with time blocks</text>
+    <text x="30" y="230" font-family="Arial, sans-serif" font-size="16" fill="#555">□ Supplies checklist</text>
+    <text x="30" y="270" font-family="Arial, sans-serif" font-size="16" fill="#555">□ Notes section</text>
+  </g>
+  
+  <!-- Template 2 -->
+  <g transform="translate(1300, 280)">
+    <rect x="0" y="0" width="500" height="350" rx="10" fill="#FFFFFF" stroke="#3498DB" stroke-width="3"/>
+    <rect x="0" y="0" width="500" height="60" rx="10" fill="#3498DB"/>
+    <text x="250" y="40" font-family="Arial, sans-serif" font-size="22" fill="#FFFFFF" text-anchor="middle" font-weight="bold">2. MEMBER ROSTER</text>
+    <text x="30" y="110" font-family="Arial, sans-serif" font-size="16" fill="#555">□ Name &amp; contact info</text>
+    <text x="30" y="150" font-family="Arial, sans-serif" font-size="16" fill="#555">□ Join date</text>
+    <text x="30" y="190" font-family="Arial, sans-serif" font-size="16" fill="#555">□ Skill level tracking</text>
+    <text x="30" y="230" font-family="Arial, sans-serif" font-size="16" fill="#555">□ Project interests</text>
+    <text x="30" y="270" font-family="Arial, sans-serif" font-size="16" fill="#555">□ Emergency contact</text>
+  </g>
+  
+  <!-- Template 3 -->
+  <g transform="translate(200, 700)">
+    <rect x="0" y="0" width="500" height="350" rx="10" fill="#FFFFFF" stroke="#1ABC9C" stroke-width="3"/>
+    <rect x="0" y="0" width="500" height="60" rx="10" fill="#1ABC9C"/>
+    <text x="250" y="40" font-family="Arial, sans-serif" font-size="22" fill="#FFFFFF" text-anchor="middle" font-weight="bold">3. ATTENDANCE TRACKER</text>
+    <text x="30" y="110" font-family="Arial, sans-serif" font-size="16" fill="#555">□ Full year (12 months)</text>
+    <text x="30" y="150" font-family="Arial, sans-serif" font-size="16" fill="#555">□ Multiple rows for members</text>
+    <text x="30" y="190" font-family="Arial, sans-serif" font-size="16" fill="#555">□ Checkbox format</text>
+    <text x="30" y="230" font-family="Arial, sans-serif" font-size="16" fill="#555">□ Quick visual reference</text>
+    <text x="30" y="270" font-family="Arial, sans-serif" font-size="16" fill="#555">□ Reusable yearly</text>
+  </g>
+  
+  <!-- Template 4 -->
+  <g transform="translate(1300, 700)">
+    <rect x="0" y="0" width="500" height="350" rx="10" fill="#FFFFFF" stroke="#9B59B6" stroke-width="3"/>
+    <rect x="0" y="0" width="500" height="60" rx="10" fill="#9B59B6"/>
+    <text x="250" y="40" font-family="Arial, sans-serif" font-size="20" fill="#FFFFFF" text-anchor="middle" font-weight="bold">4. SHOW &amp; TELL LOG</text>
+    <text x="30" y="110" font-family="Arial, sans-serif" font-size="16" fill="#555">□ Date presented</text>
+    <text x="30" y="150" font-family="Arial, sans-serif" font-size="16" fill="#555">□ Member name</text>
+    <text x="30" y="190" font-family="Arial, sans-serif" font-size="16" fill="#555">□ Project description</text>
+    <text x="30" y="230" font-family="Arial, sans-serif" font-size="16" fill="#555">□ Techniques showcased</text>
+    <text x="30" y="270" font-family="Arial, sans-serif" font-size="16" fill="#555">□ Photos/notes area</text>
+  </g>
+  
+  <!-- Template 5 -->
+  <g transform="translate(750, 1120)">
+    <rect x="0" y="0" width="500" height="350" rx="10" fill="#FFFFFF" stroke="#F39C12" stroke-width="3"/>
+    <rect x="0" y="0" width="500" height="60" rx="10" fill="#F39C12"/>
+    <text x="250" y="40" font-family="Arial, sans-serif" font-size="20" fill="#FFFFFF" text-anchor="middle" font-weight="bold">5. CUSTOM PIN ORDER FORM</text>
+    <text x="30" y="110" font-family="Arial, sans-serif" font-size="16" fill="#555">□ Club name &amp; order date</text>
+    <text x="30" y="150" font-family="Arial, sans-serif" font-size="16" fill="#555">□ Member names &amp; quantities</text>
+    <text x="30" y="190" font-family="Arial, sans-serif" font-size="16" fill="#555">□ Design specifications</text>
+    <text x="30" y="230" font-family="Arial, sans-serif" font-size="16" fill="#555">□ Price calculations</text>
+    <text x="30" y="270" font-family="Arial, sans-serif" font-size="16" fill="#555">□ Payment tracking</text>
+  </g>
+  
+  <!-- Bottom info -->
+  <text x="1000" y="1620" font-family="Arial, sans-serif" font-size="28" fill="#333" text-anchor="middle">📄 US Letter Size (8.5" × 11") • 📱 Print or Digital Use • ♾️ Unlimited Copies</text>
+  <text x="1000" y="1700" font-family="Arial, sans-serif" font-size="32" fill="#E74C3C" text-anchor="middle" font-weight="bold">Instant Download PDF</text>
+</svg>
