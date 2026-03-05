@@ -14,14 +14,22 @@ This file stores curated long-term memories for continuity across sessions.
 - Prefers gradual building over big launches
 
 ## Active Projects
+- **FLX ETC** - Priority build (Finger Lakes decals/stickers, Etsy POD) - user wants autonomous completion
+- **ADK ETC** - Follows FLX template (Adirondacks region)
+- **CampsROC.com** - Monetization research and strategy
+- **ETC COLLECTIVE** - Umbrella brand over FLX + ADK
 - Digital products for The Pin Place Etsy shop (in progress)
-- FLX ETC brand development (Finger Lakes merchandise)
-- ETC COLLECTIVE umbrella brand structure
 
 ## Learned
 - Free design service is key differentiator for The Pin Place
 - Quilt clubs are strongest repeat customer base
 - Print-on-demand via Etsy for FLX ETC
 
+## Working Style Agreement (March 5, 2026)
+- Task updates: "Starting:" and "Done:" acknowledgments required
+- Heartbeat: Once daily at 7am EST only
+- Autonomy: Build/research freely, wait for approval on external actions
+- Sub-agent structure proposed for parallel work streams
+
 ---
-Last updated: 2026-03-04
+Last updated: 2026-03-05
