@@ -1,9 +1,12 @@
 {
   "lastChecks": {
-    "websites": "2026-03-05T11:42:00-05:00",
-    "weather": "2026-03-05T11:42:00-05:00",
-    "self": "2026-03-05T11:42:00-05:00"
+    "websites": "2026-03-07T12:25:00-05:00",
+    "weather": "2026-03-07T12:25:00-05:00",
+    "self": "2026-03-07T12:25:00-05:00"
   },
-  "lastAlert": null,
-  "status": "all_healthy"
+  "lastAlert": {
+    "time": null,
+    "issues": []
+  },
+  "status": "healthy"
 }
