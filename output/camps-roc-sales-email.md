@@ -1,34 +1,40 @@
-# Camps ROC Sales Email
-
-## Subject Line Options
-
-1. Reach Rochester parents actively searching for summer camps
-2. Your camp + our audience = full enrollment this summer
-3. Get your camp in front of local families (affordable rates)
-4. CampsROC.com: Connect with Rochester parents planning summer
-5. Last call: Reserve your spot in our 2026 camp directory
+# Sales Email: Featured Camp Tier for CampsROC.com
 
 ---
 
-## Email Body
+## Subject Line Options
 
-Hi [Camp Director Name],
+1. Rochester parents are already searching for summer camps
+2. Get your camp seen before registration opens
+3. $299/year to be the first camp Rochester parents see
+4. Your camp + 50,000 Rochester parents = ?
+5. Featured placement on Rochester's camp directory
 
-Every spring, thousands of Rochester parents start searching for summer camps. They want options. They want local. They want the right fit for their kids.
+---
 
-CampsROC.com puts your camp directly in front of those parents.
+## Initial Sales Email
 
-**What we offer:**
-- Targeted local audience (Rochester and surrounding suburbs)
-- Parents who are actively searching and ready to register
-- Affordable advertising rates that work for small and large camps alike
-- Simple listing setup: we handle the details
+**Subject:** Rochester parents are already searching for summer camps
 
-**Why it works:**
-Parents trust a dedicated camp directory over generic classifieds. They come to us specifically to compare options and make decisions. Your camp belongs in that conversation.
+Hi [First Name],
 
-**Next step:**
-Reply to this email or schedule a brief 10-minute call. I will walk you through rates and get your camp listed before peak registration season.
+Rochester parents start planning summer in January. By March, most have already booked their kids' camps.
+
+I run CampsROC.com, the directory where local parents find summer camps. We are launching a "Featured Camp" tier this year, and I wanted to reach out because [Camp Name] would be a great fit.
+
+**What you get for $299/year:**
+
+- Top placement in your category (parents see you first)
+- Full photo gallery (up to 5 images)
+- Direct link to your registration page
+- Contact info and camp details prominently displayed
+- Full-year visibility (not just summer months)
+
+**The ROI:** Most camps get 70% of their registrations between January and April. Featured placement puts you in front of parents when they are planning, not when they are scrambling in June.
+
+This is a soft launch, so we are keeping it simple. No long contracts. Just one flat fee for the year.
+
+Want to chat? I am happy to do a quick 10-minute call to walk you through it. Or just reply to this email and I will send over the details.
 
 Best,
 Nick Walters
@@ -37,24 +43,46 @@ CampsROC.com
 
 ---
 
-## Follow-Up Email (1 week later)
+## Follow-Up Email Template (Send 5-7 days later)
 
-Subject: Quick follow-up: CampsROC.com listing
+**Subject:** Quick follow-up: Featured Camp spots
 
-Hi [Name],
+Hi [First Name],
 
-Wanted to circle back on my note about advertising your camp on CampsROC.com.
+Wanted to bump this to the top of your inbox. I know camp directors are juggling a million things right now.
 
-Registration season is ramping up. A few camps have already reserved their spots for 2026.
+Quick recap: CampsROC.com is offering Featured Camp listings for $299/year. Top placement, photos, direct registration links, and visibility to Rochester parents who are actively searching for camps.
 
-If you are interested in learning more about rates and placement, just reply to this email. Happy to answer any questions.
+We are only taking 10 featured camps per category this year to keep the value high.
+
+Still interested? Just reply and I will get you set up. No pressure if now is not the right time.
+
+Best,
+Nick
+
+---
+
+## Second Follow-Up (Send 10-14 days after first follow-up)
+
+**Subject:** Last call: Featured Camp listings
+
+Hi [First Name],
+
+Last email from me on this. I know how busy camp season gets.
+
+If you want to lock in a Featured Camp spot for this year, just let me know by [DATE]. After that, we are opening it up to the waitlist.
+
+Happy to answer any questions.
 
 Nick
+CampsROC.com
 
 ---
 
 ## Notes for Personalization
 
-- Mention specific camp type (theatre, STEM, sports) in opening if known
-- Reference enrollment season timing (January-March for early birds, April-May for main rush)
-- Offer to feature new or niche camps as "staff picks" for added visibility
+- Mention specific camp type/category in opening
+- Reference their website or unique offering if applicable
+- For YMCA/RMSC/Zoo: emphasize reaching new families
+- For specialty camps (STEM, arts): emphasize standing out in a crowded market
+- For sports camps: emphasize the competition for registration windows
