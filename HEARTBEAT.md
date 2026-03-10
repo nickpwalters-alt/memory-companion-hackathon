@@ -1,5 +1,24 @@
 # HEARTBEAT.md
 
+## Daily Strategic Briefing (6:45 AM EST)
+
+**CRITICAL:** At 11:45 UTC (6:45 AM EST), generate and send the Daily Strategic Briefing.
+
+### Briefing Requirements:
+- Generate fresh briefing following `/root/.openclaw/workspace/briefings/TEMPLATE.md` structure
+- Save to `/root/.openclaw/workspace/briefings/YYYY-MM-DD.md`
+- **Read TASKS.md and include task status update section**
+- Send complete briefing to user via message
+- Include: Market snapshot, business/tech developments, opportunity radar, local intelligence, personal business insights, opportunity of the day, top 3 strategic moves, task status
+
+### Research Sources:
+- Market data: web search for stocks, oil, economic indicators
+- Business trends: ecommerce, AI, entrepreneurship news
+- Local: Rochester NY weather, regional business news
+- Personal: Reference MEMORY.md and TASKS.md for active projects and context
+
+---
+
 ## Daily Checks (Morning)
 
 ### 1. Website Uptime
