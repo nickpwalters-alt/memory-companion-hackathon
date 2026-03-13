@@ -22,8 +22,11 @@ Based on Chapters 1-3, each chapter should include:
 - [x] Chapter 3 - The Myth of the Leadership Table (baseline)
 - [x] Chapter 4 - Credit Is a Currency (revised March 13, 2026)
 
+### Completed
+- [x] Chapter 5 - Manufactured Urgency (revised March 13, 2026)
+
 ### In Progress
-- [ ] Chapter 5 - Urgency as a Weapon
+- [ ] Chapter 6
 
 ### Remaining
 - [ ] Chapter 6
