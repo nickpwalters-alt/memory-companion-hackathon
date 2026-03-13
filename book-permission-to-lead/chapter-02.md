@@ -2,9 +2,9 @@
 
 ## Empire Mode
 
-The term came to me months after that morning in the parking lot. I was trying to explain my experience to a mentor, someone who had navigated executive leadership in multiple organizations over decades. I described the patterns I was seeing—the private conversations, the performative meetings, the gradual shift from solving problems to protecting positions.
+The term came to me months after that morning in the parking lot. I was sitting in a coffee shop with a mentor, someone who had navigated executive leadership in three different industries over two decades. I described the patterns I was seeing—the private conversations, the performative meetings, the gradual shift from solving problems to protecting positions.
 
-He listened quietly, then nodded.
+He listened quietly, stirring his coffee, watching the rain streak the windows the same way it had on the morning everything changed.
 
 "Sounds like they entered Empire Mode," he said.
 
@@ -54,11 +54,23 @@ In Empire Mode, dissent becomes dangerous.
 
 Questions that might slow a decision are treated as obstacles. Concerns that might complicate a narrative are treated as negativity. Leaders who raise issues find themselves excluded from future conversations, not because they are wrong, but because they are inconvenient.
 
-I watched this happen to colleagues who were smarter and more experienced than I was. Leaders who had built careers on asking good questions suddenly found their questions unwelcome. Their expertise became a liability rather than an asset. Their commitment to doing things right became evidence that they were not team players.
+I watched this happen to a colleague I will call David. He had built his career on operational excellence, on asking the hard questions that prevented costly mistakes. In our first year working together, his skepticism had saved the organization millions by catching flaws in a proposed vendor contract.
 
-The message was subtle but clear: alignment matters more than accuracy. Agreement matters more than insight. The appearance of unity matters more than the reality of good decision-making.
+But in our third year, I watched the same quality become a liability.
 
-And so the best people began to leave. Not dramatically, not angrily, but quietly, one by one, taking their expertise and their integrity with them.
+We were in a leadership meeting, reviewing a strategic initiative that had been developed without input from the operations team. David raised a series of questions about implementation—logistical concerns, resource constraints, timeline risks. Valid questions, the kind he had always asked.
+
+The room went quiet. The executive who had developed the initiative looked at David with an expression I can only describe as tired. As if David's questions were not contributions but burdens. As if the act of asking was itself a problem.
+
+"I think we need to move forward," the executive said. "We can address operational details later."
+
+David tried once more, pressing on a specific risk he had identified. But the conversation had shifted. The energy in the room had turned. People were looking at their phones, their notebooks, anywhere but at David.
+
+He stopped talking. And I noticed, over the following months, that he was invited to fewer meetings. That his input was solicited less frequently. That his expertise, once valued, had become inconvenient.
+
+He left six months later. Not dramatically, not angrily. He simply accepted a position elsewhere, taking his judgment and his integrity with him.
+
+The message had been clear: alignment matters more than accuracy. Agreement matters more than insight. The appearance of unity matters more than the reality of good decision-making.
 
 ---
 
@@ -70,7 +82,17 @@ In Empire Mode, ideas flow upward.
 
 The origin of a concept becomes less important than the position of the person who presents it. An idea raised by someone without sufficient authority is ignored or dismissed. The same idea, raised days later by someone with more power, is celebrated as innovative.
 
-I experienced this directly. I would propose initiatives in meetings, watching them land with minimal response. Then, days or weeks later, I would hear the same concepts presented by more senior leaders, receiving praise and resources and organizational momentum.
+I experienced this directly in a meeting about staff retention. We were losing nurses at an unsustainable rate, and I had spent the previous weekend analyzing exit interview data, identifying patterns, developing a proposal for addressing the root causes.
+
+I presented my findings to the leadership team. The data was clear. The recommendations were specific. The potential impact was significant.
+
+The response was minimal. A few nods. A thank you for the analysis. Then the conversation moved on to other topics.
+
+Three days later, I was in a different meeting when the Chief Operating Officer presented "an interesting approach I've been developing" to address staff retention. It was my approach. My data. My recommendations. Delivered with different words but identical substance.
+
+The room responded differently this time. Questions about implementation. Discussion of resources. Enthusiasm for the initiative.
+
+I sat quietly, watching my ideas receive the consideration they had not received when they were mine.
 
 At first, I told myself I was being petty. That credit did not matter. That the success of the idea was more important than who got recognized for it.
 
@@ -92,11 +114,21 @@ In Empire Mode, HR becomes a shield.
 
 Not because the individuals in HR are bad people. Many of them are caring, thoughtful professionals who entered the field because they wanted to help others. But the function itself is structurally designed to protect the organization, and in Empire Mode, that protection is directed primarily at leadership.
 
-Concerns about leadership behavior become communication issues. Problems of accountability become opportunities for coaching. Violations of trust become misunderstandings to be mediated.
+I learned this when a colleague raised concerns about a director whose management style was creating turnover in her department. The director was skilled at managing upward—at presenting the right image to senior leadership—but brutal in his treatment of subordinates. Three talented employees had left in six months, all citing his behavior in their exit interviews.
 
-The language changes, but the behavior remains.
+My colleague documented specific incidents. Inconsistent application of policies. Public humiliation of staff members. Retaliation against those who questioned his decisions. She presented this documentation to HR with a straightforward request: address the behavior before more people were driven away.
 
-I watched this happen repeatedly. Leaders whose actions damaged morale and eroded trust were never held responsible in any meaningful way. Instead, the people who raised concerns were guided through processes designed to help them understand the situation better. To see other perspectives. To adjust their expectations.
+The response was professional and courteous. HR listened. They asked questions. They took notes.
+
+Then they reframed.
+
+The director's behavior became "a communication style that some people find challenging." The turnover became "an opportunity to examine our retention strategies." The specific incidents became "perceptions that might benefit from additional context."
+
+My colleague was offered coaching on how to work more effectively with difficult personalities. She was invited to participate in a workshop on managing workplace conflict. She was encouraged to see the situation as a growth opportunity.
+
+What she was not offered was any indication that the director's behavior would be addressed. Any assurance that other employees would be protected. Any recognition that the problem was not her perception but the reality she was perceiving.
+
+The director continued as before. Two more employees left. And my colleague, like David before her, eventually found a position elsewhere.
 
 The message was always the same: the problem is not the behavior. The problem is your reaction to the behavior.
 
