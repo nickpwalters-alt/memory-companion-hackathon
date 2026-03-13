@@ -96,21 +96,25 @@ The question that started in my car that morning—why were they talking about m
 
 But in that moment, sitting in a parking lot on a rainy Tuesday in late October, I was simply a leader experiencing the first crack in a foundation I had trusted for years.
 
-I did not yet know that this crack would widen.
+I did not yet know how wide this crack would become.
 
-I did not yet know that I was beginning a journey that would eventually lead me to leave an organization I had served faithfully.
+I did not yet know that I was beginning a journey of learning what leadership is by refusing to accept what it had become. That I would spend the next months — the next years — watching the system reveal itself, understanding how power actually moves, recognizing the traps that catch good people and turn them into something they never wanted to be.
 
-I only knew that leadership, as I had understood it, had stopped making sense.
+I am still on that journey. Still in this organization, for now. Still showing up, still doing the work, still trying to lead with integrity in a system that does not always reward it.
 
-And I was beginning to suspect that the problem was not my understanding.
+But everything changed in that parking lot. Because I stopped trying to succeed at leadership as I had been taught it, and started asking what leadership might actually mean.
 
-The problem was the leadership itself.
+Not position. Not power. Not the accumulation of credit and status and access to the right rooms.
+
+Something else. Something I am still figuring out.
+
+This book is what I have learned so far. Not from mastering the system, but from refusing to become it.
 
 ---
 
 *I did not know it then, sitting in that parking lot with the engine running and the rain falling, but I was experiencing the first crack in a foundation I had trusted for years. The discomfort I felt was not weakness. It was my integrity, still intact, alerting me to misalignment I had been trained to ignore.*
 
-*This book is for anyone who has felt that crack. Who has sat in a car, or a conference room, or a quiet office late at night, wondering why the leadership they believed in does not match the leadership they are experiencing.*
+*This book is for anyone who has felt that crack. Who has sat in a car, or a conference room, or a quiet office late at night, wondering why the leadership they believed in does not match the leadership they are experiencing. Who is trying to lead well without becoming what they see around them.*
 
 *You are not imagining it.*
 
