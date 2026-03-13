@@ -18,7 +18,7 @@ Then, less than twenty-four hours later, I learned that another executive had pr
 
 I sat with this information for a long time.
 
-My first instinct was to feel angry. To confront the situation, to claim ownership, to insist on recognition. But something stopped me. A sense that this moment was not about this particular idea. That it was part of something larger I was only beginning to see.
+My first instinct was anger. To confront the situation, claim ownership, insist on recognition. But something stopped me. A sense that this moment was not about this particular idea. That it was part of something larger I was only beginning to see.
 
 I started paying attention to how ideas moved through the organization. Who proposed them. Who received them. Who was credited for them. And I began to notice a pattern that was remarkably consistent.
 
