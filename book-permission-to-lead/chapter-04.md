@@ -2,6 +2,10 @@
 
 ## Credit Is a Currency
 
+*If you're skimming, here's the key idea: Credit in organizations functions as currency, and it flows toward power, not merit. The best ideas often come from people least likely to be heard.*
+
+---
+
 I remember the exact moment I realized that ideas were not judged on their merit.
 
 It was not a dramatic confrontation. There was no shouting, no accusation, no moment of clear injustice that I could point to and say, "this is wrong." Instead, it was a quiet observation that landed with the weight of a pattern I had been missing.

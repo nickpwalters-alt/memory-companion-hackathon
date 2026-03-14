@@ -2,6 +2,10 @@
 
 ## Manufactured Urgency
 
+*If you're skimming, here's the key idea: Urgency is often manufactured to bypass inclusive decision-making. When crises appear suddenly and selectively, they serve power rather than the organization.*
+
+---
+
 I was away from the office when the first urgent email arrived.
 
 It was not unusual for issues to arise in my absence. I led operational functions, and operational functions are unpredictable. Equipment fails. Staffing shortages occur. Unexpected challenges emerge. Part of leadership is responding to these moments with calm and clarity.

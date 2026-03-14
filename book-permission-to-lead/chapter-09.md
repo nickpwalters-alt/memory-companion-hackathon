@@ -2,6 +2,10 @@
 
 ## When Feedback Arrives Too Late
 
+*If you're skimming, here's the key idea: Feedback that arrives after decisions is not coaching—it's justification. Vague feedback without specifics is designed to explain exclusion, not enable growth.*
+
+---
+
 The feedback came after the decision had already been made.
 
 It was delivered professionally, with the language of development and growth. Observations about my leadership approach. Suggestions for how I might be more effective. Questions about whether I was fully aligned with the direction the organization was moving.
