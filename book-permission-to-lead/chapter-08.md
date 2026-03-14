@@ -14,6 +14,10 @@ Then I began to see the pattern.
 
 ---
 
+*If you're skimming, here's the key idea: HR often serves organizational containment rather than employee protection. Concerns get reframed, behaviors get softened, and accountability gets avoided.*
+
+---
+
 A leadership behavior created tension. Not a dramatic violation, but a consistent pattern that eroded trust and damaged morale. People were concerned. They raised the issue through appropriate channels. They expected that the organization would respond.
 
 The response came through HR.
@@ -93,6 +97,10 @@ I tried to adapt. I told myself that I was being overly sensitive. That the situ
 But the patterns continued. The behaviors I had concerns about persisted. Other people raised similar concerns and received similar responses. The organization continued to protect its leaders while coaching its employees on how to adjust.
 
 And I began to understand that HR was not a resource for addressing organizational dysfunction. It was a mechanism for containing it.
+
+---
+
+*Ask yourself: Have you raised concerns only to be coached on your perceptions? Has HR reframed your problems into communication issues rather than addressing them?*
 
 ---
 

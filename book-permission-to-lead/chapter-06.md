@@ -26,6 +26,10 @@ The discussion was not about improvement. It was about alignment. About confirmi
 
 ---
 
+*Ask yourself: Have you sat in rooms where absent colleagues were analyzed? Have you wondered what is said about you when you're not present?*
+
+---
+
 This was not an isolated incident.
 
 Over time, I noticed how frequently leadership conversations turned to analysis of absent colleagues. How easily discussions moved from operational challenges to personal critique. How rarely these conversations resulted in coaching, support, or direct feedback.

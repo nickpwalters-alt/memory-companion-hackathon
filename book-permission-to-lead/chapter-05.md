@@ -56,6 +56,10 @@ Urgency was being manufactured. Not to address genuine crises but to create cond
 
 ---
 
+*Ask yourself: Have you noticed issues becoming "urgent" only when certain people are absent? Has speed been used to exclude your perspective?*
+
+---
+
 There is a difference between genuine urgency and manufactured urgency.
 
 Genuine urgency is consistent. The problem is urgent regardless of who is present. The timeline is driven by the situation itself, not by the availability of particular people. The need for action is apparent to everyone who understands the circumstances.

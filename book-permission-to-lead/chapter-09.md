@@ -56,6 +56,10 @@ This was not feedback designed to help me improve. It was feedback designed to h
 
 ---
 
+*Ask yourself: Have you received vague feedback after being excluded from decisions? Did the timing feel like justification rather than genuine coaching?*
+
+---
+
 There is a particular cruelty to narrative feedback.
 
 It denies the recipient the opportunity to respond while creating the appearance of having given them that opportunity. It justifies exclusion without allowing the excluded to understand or address the reasons for their exclusion. It shifts responsibility from the decision-makers to the person affected by the decisions.

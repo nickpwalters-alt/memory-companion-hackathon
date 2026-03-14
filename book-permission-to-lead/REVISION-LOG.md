@@ -42,6 +42,21 @@ All 14 chapters have been reviewed and verified against the style guide establis
 - Italicized closing reflections addressed to reader
 - Transitions to next chapter
 
+## Revision Pass 2 - March 14, 2026
+
+### Changes Made
+- [x] Chapter 1 - Added hook paragraph and explicit promise statement
+- [x] Chapters 4-9 - Added checkpoint asides for skimming readers:
+  - "If you're skimming, here's the key idea..." (early in chapter)
+  - "Ask yourself: Have you seen this pattern?" (mid-chapter)
+- [x] Created EMPIRE-MODE-DIAGNOSTIC.md - 10 diagnostic questions (not a checklist, but a mirror)
+
+### Rationale
+- Hook gives readers immediate stakes and promise of transformation
+- Promise statement filters audience: "This book won't teach you how to climb the ladder..."
+- Checkpoint asides acknowledge reality of busy executive readers
+- Diagnostic questions offer practical value without undermining the book's thesis
+
 ## Next Steps
 - [ ] Final read-through for flow across chapters
 - [ ] Check cross-chapter references and transitions
@@ -49,4 +64,4 @@ All 14 chapters have been reviewed and verified against the style guide establis
 - [ ] Prepare for publication
 
 ## Last Updated
-March 13, 2026 - 2:55 PM UTC
+March 14, 2026 - 10:47 AM UTC

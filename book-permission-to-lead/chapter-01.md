@@ -2,6 +2,12 @@
 
 ## The Day Leadership Stopped Making Sense
 
+I was a successful executive. I had the title, the salary, the seat at the table. And I was learning that none of it meant what I thought it meant.
+
+This book will not teach you how to climb the ladder. It will teach you how to see the ladder for what it is — and decide if you want to keep climbing.
+
+---
+
 The realization did not arrive with drama. No shouting match. No slammed doors. No moment of confrontation that would make for a compelling story at dinner parties.
 
 It arrived quietly, on a Tuesday in late October, while I was driving to work through rain that had been falling since dawn. The windshield wipers beat their steady rhythm. NPR murmured something about market futures I was not really hearing. And somewhere between the exit for the airport and the downtown interchange, I found myself gripping the steering wheel so tightly my knuckles had gone white.

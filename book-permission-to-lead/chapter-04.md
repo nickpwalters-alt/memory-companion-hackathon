@@ -36,6 +36,10 @@ I began to understand that credit was not simply recognition. It was currency. A
 
 ---
 
+*Ask yourself: Have you seen your ideas ignored, only to be celebrated when someone more senior proposed them? Have you watched credit flow upward while responsibility flows down?*
+
+---
+
 The implications of this realization were profound.
 
 If ideas were judged primarily by who proposed them, then the quality of the ideas was secondary. A mediocre concept from a senior leader received more consideration than an excellent one from a junior employee. The organization was not optimizing for the best thinking. It was optimizing for the hierarchy.

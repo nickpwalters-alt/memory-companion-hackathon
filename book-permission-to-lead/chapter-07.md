@@ -14,6 +14,10 @@ The pattern was striking.
 
 ---
 
+*If you're skimming, here's the key idea: Some leaders do operational work; others do influence work. The bandwidth gap creates a self-reinforcing cycle where those with time for influence gain more power, while those burdened with operations lose access.*
+
+---
+
 Some leaders in the organization carried operational responsibility. Their calendars reflected the weight of this burden. Back-to-back meetings. Urgent issues requiring immediate attention. The constant pressure of keeping complex systems functioning.
 
 Other leaders had different schedules. More whitespace. Fewer recurring commitments. Greater flexibility in how they spent their days.
@@ -47,6 +51,10 @@ I could not spend hours in informal conversations with senior leaders. I could n
 And so I was absent from the conversations that mattered.
 
 Not because I was excluded deliberately. But because I was excluded structurally. The demands of my role made it impossible to participate in the informal systems where influence was built.
+
+---
+
+*Ask yourself: Is your calendar full of operations while others have time for influence? Do you find decisions made without you because you were busy executing?*
 
 ---
 
