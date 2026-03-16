@@ -17,8 +17,8 @@ if [ -z "$NOTION_TOKEN" ] || [ -z "$PIN_PLACE_PAGE_ID" ]; then
     exit 1
 fi
 
-# Database IDs (from initial scan)
-ACTIVITY_LOG_DB="d5648f96-6b4d-4501-889d-78d3707faef3"
+# Database IDs
+TASKS_DB="325c0262-1399-8177-bfb3-c51c08ce3e66"
 
 # Function to create a task in Notion Activity Log
 create_activity() {
