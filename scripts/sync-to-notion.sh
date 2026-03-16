@@ -31,7 +31,7 @@ create_activity() {
     local json_payload
     json_payload=$(cat <<EOF
 {
-    "parent": { "database_id": "$ACTIVITY_LOG_DB" },
+    "parent": { "database_id": "$TASKS_DB" },
     "properties": {
         "Name": {
             "title": [{ "text": { "content": "$title" } }]
