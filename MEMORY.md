@@ -31,5 +31,10 @@ This file stores curated long-term memories for continuity across sessions.
 - Autonomy: Build/research freely, wait for approval on external actions
 - Sub-agent structure proposed for parallel work streams
 
+## Notion Integration
+- **Token:** [REDACTED]
+- **The Pin Place Page ID:** 325c0262-1399-80c5-91b8-e1ed177c92fc
+- **Connected:** March 16, 2026
+
 ---
-Last updated: 2026-03-05
+Last updated: 2026-03-16

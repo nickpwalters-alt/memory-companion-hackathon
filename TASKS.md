@@ -1,6 +1,6 @@
 # TASKS.md - Active Task Tracker
 
-**Last Updated:** 2026-03-10
+**Last Updated:** 2026-03-16
 
 ## Active Tasks
 
@@ -33,6 +33,13 @@
 ## Recently Completed
 
 None yet — this system is new.
+
+## Event & Engagement Opportunities
+
+| Event | Type | Location | Typical Date | Status | Notes |
+|-------|------|----------|--------------|--------|-------|
+| Little Italy Festival | Festival Booth | Rochester, NY | August | **Declined 2026** | Holding off this year — reconsider 2027 |
+| QuiltCon | Trade Show | Rotating | February | **Target 2027** | Priority for quilt club customer acquisition |
 
 ## Task Rules
 

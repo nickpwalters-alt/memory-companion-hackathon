@@ -51,14 +51,19 @@ Run via: `bash health-check.sh` or read HEALTH-CHECK.md
 ## How Often
 Once per day, morning (pick ~8-9 AM based on last check time).
 
-### 4. GitHub Sync Check
-Check if workspace has uncommitted changes. If yes:
-- Stage all changes (`git add -A`)
-- Commit with timestamp (`Auto-sync: YYYY-MM-DD HH:MM`)
-- Push to origin/main
+### 4. Backup & Sync Health Check
+Run `/root/.openclaw/workspace/scripts/sync-health-check.sh` to verify:
+- GitHub sync status (uncommitted changes, last push time)
+- Notion API connectivity
 
-Alert if: Push fails or merge conflicts detected
-Skip alert if: No uncommitted changes or sync successful
+Alert if: 
+- Uncommitted changes exist (>24h stale)
+- Last push was >24 hours ago
+- Notion API unreachable
+
+Skip alert if: All systems synced and healthy
+
+Auto-sync: If uncommitted changes detected, run `auto-commit.sh` to push to GitHub.
 
 ## State Tracking
 Use memory/heartbeat-state.json to track last check times and avoid duplicate alerts.
