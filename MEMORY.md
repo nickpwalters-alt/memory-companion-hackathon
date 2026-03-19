@@ -36,5 +36,14 @@ This file stores curated long-term memories for continuity across sessions.
 - **The Pin Place Page ID:** 325c0262-1399-80c5-91b8-e1ed177c92fc
 - **Connected:** March 16, 2026
 
+## Book Project: Permission to Lead
+- **Location:** `/root/.openclaw/workspace/book-permission-to-lead/`
+- **Repository:** GitHub (buddyfiles repo)
+- **Status:** Ready for publication (15 chapters complete)
+- **Core concept:** "Empire Mode" - when organizations optimize for power preservation over mission
+- **Key themes:** Moral burnout, pattern recognition, permission to leave toxic leadership environments
+- **Chapter 10.5 added:** March 17, 2026 - "The Version They Never Got" (revised and published)
+- **Next steps:** User reviewing for accuracy before final publication
+
 ---
-Last updated: 2026-03-16
+Last updated: 2026-03-17
