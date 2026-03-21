@@ -57,6 +57,17 @@ Last updated: 2026-03-21
 
 ---
 
+## Home Infrastructure
+**Status:** 🟡 Functional, optimization opportunity
+**ISP:** Greenlight Networks
+**Plan:** Billing shows 500 Mbps, actual speeds ~663/353 Mbps (WiFi 6E)
+**Router:** Google Nest Pro 6E + 2 access points
+**Notes:** Getting better-than-expected speeds on wireless. Billing discrepancy in user's favor — no action needed.
+**Next action:** Relocate router/access points for better coverage (family of 5, heavy streaming, wife WFH needs reliability)
+**Optimization tips:** Centralize main router, keep wife's work area closest to primary node, elevate access points off floor
+
+---
+
 ## Legend
 
 - 🟢 Active / on track
