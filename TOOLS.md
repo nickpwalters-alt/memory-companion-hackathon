@@ -16,6 +16,14 @@ Last updated: 2026-03-21
 - Complex tool chaining (can timeout or loop)
 - Real-time visual workflows (image generation, mockup iteration)
 
+## Quick Commands
+
+| Phrase | Action |
+|--------|--------|
+| "sync to github" or "push changes" | Runs auto-commit.sh to backup workspace to GitHub |
+| "refresh context" | Re-read MEMORY.md, USER.md, voice-profile.md |
+| "add to working.md" | Append content to ~/workspace/working.md |
+
 ## How to Work With Me
 
 **1. Scratch file pattern**
