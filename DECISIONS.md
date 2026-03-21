@@ -8,6 +8,16 @@ Last updated: 2026-03-21
 
 ### March
 
+**2026-03-21:** Tax filing status for 2025
+- Selected Married filing jointly (standard deduction $16,050)
+- Rationale: Double the deduction vs. separately, almost always better for married couples
+- Empire State Child Credit: $990 total ($330 × 3 kids, ages 8, 8, 11)
+
+**2026-03-21:** Tax prep service for 2025
+- Selected FreeTaxUSA (~$30) over TurboTax Self-Employed (~$130+) or CPA ($400+)
+- Rationale: Business income straightforward (Schedule C, no depreciation, no complex deductions)
+- Backup plan: If refund seems low, get CPA review before filing
+
 **2026-03-21:** FLX ETC launch approach
 - Decided to focus on 5 core "Finger Lakes Proud" designs rather than broad catalog
 - Rationale: Faster to market, test demand before expanding
