@@ -48,10 +48,18 @@ Skip alert if: All checks PASS
 
 Run via: `bash health-check.sh` or read HEALTH-CHECK.md
 
+### 4. Web Search Status
+Test web search functionality with a simple query (e.g., "test").
+
+Alert if: Web search returns API error (Brave API key invalid, service down, etc.)
+Skip alert if: Search returns valid results
+
+Purpose: Let user know when web-dependent tasks won't work before they start them.
+
 ## How Often
 Once per day, morning (pick ~8-9 AM based on last check time).
 
-### 4. Backup & Sync Health Check
+### 5. Backup & Sync Health Check
 Run `/root/.openclaw/workspace/scripts/sync-health-check.sh` to verify:
 - GitHub sync status (uncommitted changes, last push time)
 - Notion API connectivity
@@ -64,6 +72,11 @@ Alert if:
 Skip alert if: All systems synced and healthy
 
 Auto-sync: If uncommitted changes detected, run `auto-commit.sh` to push to GitHub.
+
+## Alerting Rules
+**ALWAYS alert the user if ANY check shows issues.** Do not skip alerting — the user explicitly requested to be notified when "something is out of whack."
+
+Alert via: Reply to the heartbeat with the specific issues found.
 
 ## State Tracking
 Use memory/heartbeat-state.json to track last check times and avoid duplicate alerts.
