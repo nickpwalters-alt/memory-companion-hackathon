@@ -52,7 +52,7 @@ exports.handler = async (event) => {
           Contact: { rich_text: [{ text: { content: data.contact_email || '' } }] }
         },
         children: [
-          { object: 'block', type: 'paragraph', paragraph: { text: [{ type: 'text', text: { content: data.full_desc || '' } }] } }
+          { object: 'block', type: 'paragraph', paragraph: { rich_text: [{ type: 'text', text: { content: data.full_desc || '' } }] } }
         ]
       })
     });
