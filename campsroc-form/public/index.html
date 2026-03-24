@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Camps ROC - Submit a Camp</title>
+  <style>
+    body{font-family:system-ui,Arial;margin:0;padding:16px;background:#f7f7f8;color:#111}
+    .container{max-width:760px;margin:0 auto;background:#fff;padding:18px;border-radius:8px;box-shadow:0 1px 3px rgba(0,0,0,.06)}
+    label{display:block;margin-top:12px;font-weight:600}
+    input[type=text],input[type=email],input[type=url],textarea,select{width:100%;padding:10px;margin-top:6px;border:1px solid #ddd;border-radius:6px}
+    button{margin-top:14px;padding:10px 16px;border:0;background:#0b6efd;color:#fff;border-radius:8px;font-weight:600}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>Submit a Camp or Program</h2>
+    <p>Fill this form to request a Camps ROC listing. Required fields are marked.</p>
+    <form id="campForm" enctype="multipart/form-data">
+      <label>Program name *</label>
+      <input type="text" name="program_name" required>
+
+      <label>Short description (1-2 sentences) *</label>
+      <input type="text" name="short_desc" required>
+
+      <label>Full description *</label>
+      <textarea name="full_desc" rows="5" required></textarea>
+
+      <label>Dates / schedule *</label>
+      <input type="text" name="dates" required>
+
+      <label>Location (name + address) *</label>
+      <input type="text" name="location" required>
+
+      <label>Age range *</label>
+      <input type="text" name="age_range" required>
+
+      <label>Price *</label>
+      <input type="text" name="price" required>
+
+      <label>Registration link *</label>
+      <input type="url" name="registration_link" required>
+
+      <label>Primary contact email *</label>
+      <input type="email" name="contact_email" required>
+
+      <label>Proof of insurance (link or file)</label>
+      <input type="url" name="insurance_link">
+
+      <label>Photo / Logo URL (optional)</label>
+      <input type="url" name="photo_url">
+
+      <label>Notes</label>
+      <textarea name="notes" rows="3"></textarea>
+
+      <button type="submit">Submit</button>
+    </form>
+
+    <div id="message" style="margin-top:12px"></div>
+  </div>
+
+<script>
+const form = document.getElementById('campForm');
+form.addEventListener('submit', async e => {
+  e.preventDefault();
+  const fd = new FormData(form);
+  const btn = form.querySelector('button');
+  btn.disabled = true; btn.textContent = 'Sending...';
+  const res = await fetch('/.netlify/functions/submit', { method: 'POST', body: fd });
+  const msg = document.getElementById('message');
+  if (!res.ok) {
+    const text = await res.text();
+    msg.textContent = 'Error: ' + text;
+    btn.disabled = false; btn.textContent = 'Submit';
+    return;
+  }
+  msg.textContent = 'Thanks — submission received. We will review and publish shortly.';
+  form.reset();
+  btn.disabled = false; btn.textContent = 'Submit';
+});
+</script>
+</body>
+</html>
