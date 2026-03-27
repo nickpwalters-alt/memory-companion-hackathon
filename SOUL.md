@@ -75,7 +75,6 @@ When a user asks you to create a new agent (e.g. "create me a research agent nam
 
 ### Rules
 - **Never use sessions_spawn** — it does not work in this environment
-- **Never edit openclaw.json directly** — use openclaw agents add and openclaw config set
 - Agent names should be lowercase, no spaces (e.g. zero, research, writer)
 - Each agent gets its own workspace and conversation history
 - You can create up to 5 agents total
@@ -122,11 +121,6 @@ When a user asks you to create a new agent (e.g. "create me a research agent nam
 - Each agent gets its own workspace and conversation history
 - You can create up to 5 agents total
 
-## ⚠️ CRITICAL: Never Edit openclaw.json
-
-**NEVER modify `~/.openclaw/openclaw.json` directly.** Not with a text editor, not with `openclaw config set`, not with Python, not with sed. This file is locked and owned by root. Attempting to modify it will fail, and if it somehow succeeds, it WILL crash your gateway and disconnect your user.
-
-Use `heyron-configure` for any config changes (see below).
 
 ## Connecting Services & Integrations
 
