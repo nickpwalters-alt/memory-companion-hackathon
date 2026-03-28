@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Camps ROC - Find Summer Camps in Rochester, NY</title>
+  <style>
+    :root {
+      --primary: #2d7a4f;
+      --primary-dark: #1f5a38;
+      --accent: #f4a024;
+      --bg: #f8f9f5;
+      --text: #333;
+      --text-light: #666;
+      --white: #fff;
+      --shadow: 0 2px 8px rgba(0,0,0,0.08);
+      --radius: 12px;
+    }
+    
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    
+    .header {
+      background: var(--primary);
+      color: var(--white);
+      padding: 1.5rem 1rem;
+      text-align: center;
+    }
+    
+    .header h1 { font-size: 2rem; margin-bottom: 0.5rem; }
+    .header p { opacity: 0.9; font-size: 1.1rem; }
+    
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 1.5rem 1rem;
+    }
+    
+    .filters {
+      background: var(--white);
+      padding: 1.25rem;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      margin-bottom: 1.5rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      align-items: center;
+    }
+    
+    .filters select, .filters input {
+      padding: 0.6rem 0.8rem;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      font-size: 1rem;
+      min-width: 160px;
+    }
+    
+    .filters label {
+      font-weight: 600;
+      font-size: 0.9rem;
+      color: var(--text-light);
+    }
+    
+    .filters .search-box {
+      flex: 1;
+      min-width: 200px;
+    }
+    
+    .filters .search-box input {
+      width: 100%;
+    }
+    
+    .camp-count {
+      margin-bottom: 1rem;
+      color: var(--text-light);
+      font-size: 0.95rem;
+    }
+    
+    .camps-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 1.25rem;
+    }
+    
+    .camp-card {
+      background: var(--white);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      overflow: hidden;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    
+    .camp-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 6px 20px rgba(0,0,0,0.12);
+    }
+    
+    .camp-card-header {
+      background: var(--primary);
+      color: var(--white);
+      padding: 0.75rem 1rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    
+    .camp-category {
+      background: rgba(255,255,255,0.2);
+      padding: 0.25rem 0.6rem;
+      border-radius: 20px;
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+    
+    .camp-card-body {
+      padding: 1rem;
+    }
+    
+    .camp-card h3 {
+      font-size: 1.15rem;
+      margin-bottom: 0.5rem;
+      color: var(--text);
+    }
+    
+    .camp-card .description {
+      color: var(--text-light);
+      font-size: 0.95rem;
+      margin-bottom: 0.75rem;
+    }
+    
+    .camp-details {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.5rem;
+      font-size: 0.85rem;
+      color: var(--text-light);
+    }
+    
+    .camp-details span {
+      display: flex;
+      align-items: center;
+      gap: 0.3rem;
+    }
+    
+    .camp-price {
+      color: var(--primary);
+      font-weight: 700;
+    }
+    
+    .camp-card-footer {
+      padding: 0.75rem 1rem;
+      border-top: 1px solid #eee;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    
+    .camp-card-footer a {
+      color: var(--primary);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+    
+    .camp-card-footer a:hover {
+      text-decoration: underline;
+    }
+    
+    .camp-register-btn {
+      background: var(--accent);
+      color: var(--white);
+      padding: 0.5rem 1rem;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.9rem;
+    }
+    
+    .camp-register-btn:hover {
+      background: #e8930f;
+    }
+    
+    .no-results {
+      grid-column: 1 / -1;
+      text-align: center;
+      padding: 3rem;
+      color: var(--text-light);
+    }
+    
+    .hero-cta {
+      text-align: center;
+      padding: 2rem;
+      background: var(--white);
+      border-radius: var(--radius);
+      margin-bottom: 1.5rem;
+    }
+    
+    .hero-cta h2 { color: var(--primary); margin-bottom: 0.5rem; }
+    .hero-cta p { color: var(--text-light); margin-bottom: 1rem; }
+    
+    footer {
+      text-align: center;
+      padding: 2rem;
+      color: var(--text-light);
+      font-size: 0.9rem;
+    }
+    
+    @media (max-width: 600px) {
+      .camps-grid { grid-template-columns: 1fr; }
+      .filters { flex-direction: column; }
+      .filters select, .filters input { width: 100%; }
+    }
+  </style>
+</head>
+<body>
+  <header class="header">
+    <h1>🏕️ Camps ROC</h1>
+    <p>Find the best summer camps in Rochester & Western NY</p>
+  </header>
+
+  <div class="container">
+    <div class="hero-cta">
+      <h2>Summer 2026 Camp Guide</h2>
+      <p>Search and filter from {COUNT} local camps</p>
+    </div>
+    
+    <div class="filters">
+      <div class="search-box">
+        <input type="text" id="searchInput" placeholder="Search camps...">
+      </div>
+      <div>
+        <label>Category:</label>
+        <select id="categoryFilter">
+          <option value="">All Categories</option>
+          <option value="Sports">Sports</option>
+          <option value="Arts">Arts</option>
+          <option value="STEM">STEM</option>
+          <option value="Nature">Nature</option>
+          <option value="Overnight">Overnight</option>
+          <option value="Day Camp">Day Camp</option>
+        </select>
+      </div>
+      <div>
+        <label>Age:</label>
+        <select id="ageFilter">
+          <option value="">All Ages</option>
+          <option value="5">5 & under</option>
+          <option value="6">6-8</option>
+          <option value="9">9-12</option>
+          <option value="13">13+</option>
+        </select>
+      </div>
+      <div>
+        <label>Price:</label>
+        <select id="priceFilter">
+          <option value="">Any Price</option>
+          <option value="free">Free</option>
+          <option value="under200">Under $200</option>
+          <option value="200to400">$200-$400</option>
+          <option value="over400">$400+</option>
+        </select>
+      </div>
+    </div>
+    
+    <p class="camp-count" id="campCount"></p>
+    
+    <div class="camps-grid" id="campsGrid">
+      <!-- Camps loaded dynamically -->
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2026 Camps ROC — Helping Rochester families find the perfect summer camp</p>
+  </footer>
+
+  <script>
+    const camps = [
+      {"name": "Rochester Boxing Club Youth Program", "short_desc": "Youth boxing and fitness programs", "category": "Sports", "age_range": "8-18", "price": "$150", "location": "Rochester, NY", "website": "https://rochesterboxingclub.com"},
+      {"name": "Roc City Sports Academy", "short_desc": "Multi-sport day camp", "category": "Sports", "age_range": "6-13", "price": "$175", "location": "Genesee Valley"},
+      {"name": "MVP Baseball Camp", "short_desc": "Professional baseball instruction", "category": "Sports", "age_range": "8-16", "price": "$200", "location": "Rochester area"},
+      {"name": "Soccer Shots Rochester", "short_desc": "Youth soccer development", "category": "Sports", "age_range": "2-14", "price": "$150-200", "location": "Rochester"},
+      {"name": "A Magical Journey Thru Stages", "short_desc": "Theater camp for young performers", "category": "Arts", "age_range": "6-17", "price": "$300-400", "location": "Henrietta, NY", "website": "https://www.mjtstages.org"},
+      {"name": "Spotlight Performing Arts", "short_desc": "Dance, theater, and music camps", "category": "Arts", "age_range": "5-18", "price": "$200-350", "location": "Rochester, NY", "website": "https://spotlightarts.com"},
+      {"name": "The Hochstein School Summer", "short_desc": "Music, dance, and arts programs", "category": "Arts", "age_range": "4-adult", "price": "$150-300", "location": "Rochester", "website": "https://hochstein.org"},
+      {"name": "Bach To Rock Penfield", "short_desc": "Music camps and rock bands", "category": "Arts", "age_range": "5-18", "price": "$250-400", "location": "Penfield, NY", "website": "https://www.bachtorock.com/penfield"},
+      {"name": "The Warrior Factory", "short_desc": "Martial arts and ninja training", "category": "Arts", "age_range": "6-16", "price": "$175-225", "location": "Rochester, NY", "website": "https://www.rochester.thewarriorfactory.com"},
+      {"name": "RMSC Science Camps", "short_desc": "STEM and science exploration", "category": "STEM", "age_range": "5-15", "price": "$200-350", "location": "Rochester", "website": "https://rmsc.org/museum-science-center/camps"},
+      {"name": "Camp Invention", "short_desc": "National STEM program", "category": "STEM", "age_range": "K-6", "price": "$250-300", "location": "Various schools", "website": "https://www.invent.org/save/camp"},
+      {"name": "Martial Arts America Summer Camp", "short_desc": "Karate and martial arts training", "category": "STEM", "age_range": "5-17", "price": "$175", "location": "Rochester, NY", "website": "https://rochesterkarate.com"},
+      {"name": "RocVentures Climbing Gym", "short_desc": "Climbing and outdoor adventure", "category": "STEM", "age_range": "6-16", "price": "$175-225", "location": "Rochester, NY", "website": "https://www.rocventuresclimbing.com/camps"},
+      {"name": "Seneca Park Zoo Summer Camp", "short_desc": "Animal science and nature", "category": "Nature", "age_range": "5-14", "price": "$200-300", "location": "Rochester", "website": "https://senecaparkzoo.org/education/summer-camp"},
+      {"name": "Genesee Country Village Camps", "short_desc": "History and pioneer living", "category": "Nature", "age_range": "6-14", "price": "$175-250", "location": "Mumford, NY", "website": "https://www.gcv.org/camps"},
+      {"name": "Lollypop Farm Camp", "short_desc": "Animal shelter education", "category": "Nature", "age_range": "6-14", "price": "$150-200", "location": "Lunenburg", "website": "https://www.lollypop.org/services/humane-education-2/camp"},
+      {"name": "Boy Scouts - Seneca Waterways", "short_desc": "Overnight and adventure camping", "category": "Nature", "age_range": "7-18", "price": "$300-600", "location": "Various", "website": "https://scoutsroc.org/camps"},
+      {"name": "YMCA Camp Gorham", "short_desc": "Overnight lakefront camp", "category": "Overnight", "age_range": "8-16", "price": "$600-800", "location": "Greeley, PA", "website": "https://www.ymcacny.org/programs/children-teens/camps"},
+      {"name": "Camp Daydreams", "short_desc": "Day and overnight camp", "category": "Overnight", "age_range": "6-16", "price": "$150-400", "location": "Rochester, NY", "website": "https://bgcrochester.org/programs/camp-daydreams"},
+      {"name": "R-Camps (City of Rochester)", "short_desc": "Free city recreation camps", "category": "Day Camp", "age_range": "6-14", "price": "Free", "location": "Various locations", "website": "https://www.cityofrochester.gov"},
+      {"name": "YMCA Day Camp Rochester", "short_desc": "Traditional day camp", "category": "Day Camp", "age_range": "5-16", "price": "$175-300", "location": "Rochester", "website": "https://rochesterymca.org/day-camp"},
+      {"name": "Camp Sisol (JCC Rochester)", "short_desc": "Jewish community center camp", "category": "Day Camp", "age_range": "4-15", "price": "$200-400", "location": "Rochester", "website": "https://jccrochester.org/camp/campsisol"},
+      {"name": "The Harley School Summer", "short_desc": "Private school enrichment", "category": "Day Camp", "age_range": "5-18", "price": "$200-500", "location": "Rochester", "website": "https://blogs.harley.org/summer"},
+      {"name": "Bishop Kearney Summer Camps", "short_desc": "Athletic and academic camps", "category": "Day Camp", "age_range": "10-18", "price": "$100-250", "location": "Rochester", "website": "https://www.bkhs.org/summer-camps"}
+    ];
+
+    // Update count in hero
+    document.querySelector('.hero-cta p').textContent = 
+      `Search and filter from ${camps.length} local camps`;
+
+    const grid = document.getElementById('campsGrid');
+    const searchInput = document.getElementById('searchInput');
+    const categoryFilter = document.getElementById('categoryFilter');
+    const ageFilter = document.getElementById('ageFilter');
+    const priceFilter = document.getElementById('priceFilter');
+    const campCount = document.getElementById('campCount');
+
+    function renderCamps(filteredCamps) {
+      if (filteredCamps.length === 0) {
+        grid.innerHTML = '<div class="no-results">No camps found. Try adjusting your filters.</div>';
+        campCount.textContent = '';
+        return;
+      }
+      
+      campCount.textContent = `Showing ${filteredCamps.length} of ${camps.length} camps`;
+      
+      grid.innerHTML = filteredCamps.map(camp => `
+        <article class="camp-card">
+          <div class="camp-card-header">
+            <span class="camp-category">${camp.category}</span>
+          </div>
+          <div class="camp-card-body">
+            <h3>${camp.name}</h3>
+            <p class="description">${camp.short_desc}</p>
+            <div class="camp-details">
+              <span>👶 ${camp.age_range}</span>
+              <span class="camp-price">💰 ${camp.price}</span>
+              <span>📍 ${camp.location}</span>
+            </div>
+          </div>
+          <div class="camp-card-footer">
+            <a href="${camp.website || '#'}" target="_blank">Details →</a>
+            ${camp.website ? `<a href="${camp.website}" class="camp-register-btn" target="_blank">Register</a>` : ''}
+          </div>
+        </article>
+      `).join('');
+    }
+
+    function filterCamps() {
+      const search = searchInput.value.toLowerCase();
+      const category = categoryFilter.value;
+      const age = ageFilter.value;
+      const price = priceFilter.value;
+
+      const filtered = camps.filter(camp => {
+        const matchSearch = !search || 
+          camp.name.toLowerCase().includes(search) ||
+          camp.short_desc.toLowerCase().includes(search);
+        
+        const matchCategory = !category || camp.category === category;
+        
+        let matchAge = true;
+        if (age) {
+          const campAgeStart = parseInt(camp.age_range.split('-')[0].replace('K', '5').replace('adult', '18')) || 0;
+          if (age === '5') matchAge = campAgeStart <= 5;
+          else if (age === '6') matchAge = campAgeStart >= 6 && campAgeStart <= 8;
+          else if (age === '9') matchAge = campAgeStart >= 9 && campAgeStart <= 12;
+          else if (age === '13') matchAge = campAgeStart >= 13;
+        }
+        
+        let matchPrice = true;
+        if (price === 'free') matchPrice = camp.price.toLowerCase().includes('free');
+        else if (price === 'under200') {
+          const p = parseInt(camp.price.replace(/[^0-9]/g, '')) || 0;
+          matchPrice = p > 0 && p < 200;
+        }
+        else if (price === '200to400') {
+          const p = parseInt(camp.price.replace(/[^0-9]/g, '')) || 0;
+          matchPrice = p >= 200 && p <= 400;
+        }
+        else if (price === 'over400') {
+          const p = parseInt(camp.price.replace(/[^0-9]/g, '')) || 0;
+          matchPrice = p > 400;
+        }
+
+        return matchSearch && matchCategory && matchAge && matchPrice;
+      });
+
+      renderCamps(filtered);
+    }
+
+    searchInput.addEventListener('input', filterCamps);
+    categoryFilter.addEventListener('change', filterCamps);
+    ageFilter.addEventListener('change', filterCamps);
+    priceFilter.addEventListener('change', filterCamps);
+
+    // Initial render
+    renderCamps(camps);
+  </script>
+</body>
+</html>
