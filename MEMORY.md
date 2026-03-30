@@ -20,6 +20,16 @@ This file stores curated long-term memories for continuity across sessions.
 - **ETC COLLECTIVE** - Umbrella brand over FLX + ADK
 - Digital products for The Pin Place Etsy shop (in progress)
 
+## ETC Central (etccentral.com)
+- **Platform:** WordPress.com
+- **Credentials saved:** ~/.openclaw/workspace/.env
+- **Live at:** https://etccentral.com
+- **Pages created:**
+  - Home (etccentral.com)
+  - About (etccentral.com/about/) - ID 30
+  - Contact (etccentral.com/contact/) - ID 26
+- **Need:** Images for product lines, contact form plugin
+
 ## Learned
 - Free design service is key differentiator for The Pin Place
 - Quilt clubs are strongest repeat customer base
