@@ -3,21 +3,28 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ETC Central – Coming Soon</title>
+    <title>ETC Central – Custom Pins & Decals for Clubs & Teams</title>
+    <meta name="description" content="Umbrella brand for custom enamel pins, decals, and apparel. Family-owned in Rochester, NY since 1977.">
     <style>
         * {
             margin: 0;
             padding: 0;
             box-sizing: border-box;
         }
+        :root {
+            --orange: #e85d04;
+            --dark: #1a1a1a;
+            --light: #fafafa;
+            --gray: #666;
+        }
         body {
             font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
             line-height: 1.6;
             color: #333;
-            background: #fafafa;
+            background: var(--light);
         }
         header {
-            background: #1a1a1a;
+            background: var(--dark);
             color: white;
             padding: 1.5rem 2rem;
             text-align: center;
@@ -28,12 +35,19 @@
             letter-spacing: 2px;
         }
         header span {
-            color: #e85d04;
+            color: var(--orange);
+        }
+        .tagline {
+            background: var(--dark);
+            color: #999;
+            text-align: center;
+            padding: 0.75rem;
+            font-size: 0.9rem;
         }
         .hero {
-            background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
+            background: linear-gradient(135deg, var(--dark) 0%, #2d2d2d 100%);
             color: white;
-            padding: 4rem 2rem;
+            padding: 5rem 2rem;
             text-align: center;
         }
         .hero h2 {
@@ -43,99 +57,126 @@
         }
         .hero p {
             font-size: 1.2rem;
-            opacity: 0.8;
+            opacity: 0.85;
             max-width: 600px;
             margin: 0 auto 2rem;
+            line-height: 1.7;
         }
-        .cta {
-            display: inline-block;
-            background: #e85d04;
-            color: white;
-            padding: 1rem 2rem;
-            text-decoration: none;
-            border-radius: 4px;
-            font-weight: 500;
-            transition: background 0.3s;
-        }
-        .cta:hover {
-            background: #d45003;
-        }
-        .products {
+        .story {
+            background: white;
             padding: 4rem 2rem;
-            max-width: 1000px;
+            text-align: center;
+        }
+        .story-content {
+            max-width: 700px;
             margin: 0 auto;
         }
-        .products h3 {
+        .story h3 {
+            font-size: 1.8rem;
+            font-weight: 300;
+            margin-bottom: 1.5rem;
+            color: var(--dark);
+        }
+        .story p {
+            color: var(--gray);
+            font-size: 1.05rem;
+            line-height: 1.8;
+        }
+        .brands {
+            padding: 4rem 2rem;
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+        .brands h3 {
             text-align: center;
-            margin-bottom: 2rem;
+            margin-bottom: 3rem;
             font-weight: 300;
             font-size: 1.8rem;
+            color: var(--dark);
         }
-        .product-grid {
+        .brand-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
             gap: 2rem;
         }
-        .product-card {
+        .brand-card {
             background: white;
-            border-radius: 8px;
+            border-radius: 12px;
             overflow: hidden;
-            box-shadow: 0 2px 10px rgba(0,0,0,0.08);
-            transition: transform 0.3s;
+            box-shadow: 0 2px 15px rgba(0,0,0,0.08);
+            transition: transform 0.3s, box-shadow 0.3s;
         }
-        .product-card:hover {
+        .brand-card:hover {
             transform: translateY(-5px);
+            box-shadow: 0 8px 30px rgba(0,0,0,0.12);
         }
-        .product-card .placeholder {
-            background: #e8e8e8;
-            height: 180px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: #999;
-            font-size: 0.9rem;
+        .brand-card .color-bar {
+            height: 6px;
         }
-        .product-card .info {
-            padding: 1.5rem;
+        .brand-card.flx .color-bar { background: #4DA64D; }
+        .brand-card.adk .color-bar { background: #2E7D32; }
+        .brand-card.pins .color-bar { background: var(--orange); }
+        .brand-card.roc .color-bar { background: #C62828; }
+        
+        .brand-card .info {
+            padding: 1.75rem;
         }
-        .product-card h4 {
-            font-size: 1.2rem;
+        .brand-card h4 {
+            font-size: 1.3rem;
             margin-bottom: 0.5rem;
-            color: #1a1a1a;
+            color: var(--dark);
         }
-        .product-card p {
-            color: #666;
+        .brand-card .tagline-text {
+            color: var(--gray);
+            font-size: 0.9rem;
+            margin-bottom: 1rem;
+            font-style: italic;
+        }
+        .brand-card p {
+            color: #555;
+            font-size: 0.95rem;
+            margin-bottom: 1.25rem;
+        }
+        .brand-card .link {
+            color: var(--orange);
+            text-decoration: none;
+            font-weight: 500;
             font-size: 0.95rem;
         }
-        .about {
-            background: white;
+        .brand-card .link:hover {
+            text-decoration: underline;
+        }
+        .cta-section {
+            background: var(--dark);
+            color: white;
             padding: 4rem 2rem;
             text-align: center;
         }
-        .about h3 {
-            font-weight: 300;
+        .cta-section h3 {
             font-size: 1.8rem;
+            font-weight: 300;
             margin-bottom: 1rem;
         }
-        .about p {
-            max-width: 600px;
-            margin: 0 auto;
-            color: #666;
+        .cta-section p {
+            opacity: 0.8;
+            margin-bottom: 2rem;
+            max-width: 500px;
+            margin-left: auto;
+            margin-right: auto;
         }
         footer {
-            background: #1a1a1a;
+            background: var(--dark);
             color: #666;
             padding: 2rem;
             text-align: center;
             font-size: 0.85rem;
         }
-        footer a {
-            color: #e85d04;
-            text-decoration: none;
+        footer p {
+            margin-bottom: 0.5rem;
         }
         @media (max-width: 600px) {
             .hero h2 { font-size: 1.8rem; }
-            .products, .about { padding: 2rem 1rem; }
+            .story, .brands, .cta-section { padding: 2.5rem 1.5rem; }
         }
     </style>
 </head>
@@ -143,48 +184,71 @@
     <header>
         <h1>ETC <span>Central</span></h1>
     </header>
+    <div class="tagline">Family-owned since 1977 · Rochester, NY</div>
 
     <section class="hero">
-        <h2>Custom Pins & Decals</h2>
-        <p>Premium custom enamel pins and decals for clubs, teams, and organizations. Made in Rochester, NY.</p>
-        <a href="mailto:hello@etccentral.com" class="cta">Get a Quote</a>
+        <h2>One Family. One Mission.</h2>
+        <p>For nearly 50 years, we've been helping clubs, teams, and organizations find their identity with custom merchandise that tells their story.</p>
     </section>
 
-    <section class="products">
-        <h3>Our Lines</h3>
-        <div class="product-grid">
-            <div class="product-card">
-                <div class="placeholder">FLX ETC Image</div>
+    <section class="story">
+        <div class="story-content">
+            <h3>It Started with Pins</h3>
+            <p>Back in 1977, The Pin Place began as a small operation creating custom enamel pins for local clubs and organizations. What started as a way to help community groups stand out grew into a legacy.<br><br>Today, that same spirit lives on under ETC Central. Whether it's pins, decals, or apparel, we help bring your group's vision to life with quality craftsmanship and personal service you won't find anywhere else.</p>
+        </div>
+    </section>
+
+    <section class="brands">
+        <h3>Our Family of Brands</h3>
+        <div class="brand-grid">
+            <div class="brand-card flx">
+                <div class="color-bar"></div>
                 <div class="info">
                     <h4>FLX ETC</h4>
-                    <p>Finger Lakes inspired stickers, decals, and custom merchandise celebrating the region.</p>
+                    <div class="tagline-text">Finger Lakes Inspired</div>
+                    <p>Stickers, decals, and custom merchandise celebrating the Finger Lakes region. Perfect for local clubs, breweries, and events.</p>
+                    <a href="https://flxetc.com" class="link" target="_blank">Visit FLX ETC →</a>
                 </div>
             </div>
-            <div class="product-card">
-                <div class="placeholder">ADK ETC Image</div>
+            <div class="brand-card adk">
+                <div class="color-bar"></div>
                 <div class="info">
                     <h4>ADK ETC</h4>
-                    <p>Adirondack inspired designs for outdoor enthusiasts and local clubs.</p>
+                    <div class="tagline-text">Adirondack Inspired</div>
+                    <p>Outdoor-themed designs for hikers, adventurers, and local clubs. Mountain pride meets small-town charm.</p>
+                    <a href="#" class="link">Coming Soon</a>
                 </div>
             </div>
-            <div class="product-card">
-                <div class="placeholder">Custom Pins Image</div>
+            <div class="brand-card pins">
+                <div class="color-bar"></div>
                 <div class="info">
-                    <h4>Custom Pins</h4>
-                    <p>High-quality enamel pins for organizations, teams, and events. Free design service.</p>
+                    <h4>The Pin Place</h4>
+                    <div class="tagline-text">Custom Enamel Pins</div>
+                    <p>Our original craft. High-quality enamel pins for organizations, teams, and events. Free design service included.</p>
+                    <a href="https://thepinplace.com" class="link" target="_blank">Visit The Pin Place →</a>
+                </div>
+            </div>
+            <div class="brand-card roc">
+                <div class="color-bar"></div>
+                <div class="info">
+                    <h4>ROC MAFIA</h4>
+                    <div class="tagline-text">Rochester Pride</div>
+                    <p>Apparel and merchandise inspired by Rochester and the Buffalo Bills. Represent your city in style.</p>
+                    <a href="https://rocmafia.com" class="link" target="_blank">Visit ROC MAFIA →</a>
                 </div>
             </div>
         </div>
     </section>
 
-    <section class="about">
-        <h3>About ETC Central</h3>
-        <p>We're a family-owned business dedicated to helping clubs, teams, and organizations stand out with custom merchandise. From pins to decals, we bring your vision to life with quality craftsmanship and personal service.</p>
+    <section class="cta-section">
+        <h3>Ready to Create Something?</h3>
+        <p>Whether you need pins, decals, or apparel, we've got you covered. Tell us about your project and we'll bring it to life.</p>
+        <p style="font-size: 1.1rem; opacity: 1;">Coming Soon</p>
     </section>
 
     <footer>
-        <p>&copy; 2026 ETC Central. All rights reserved.</p>
-        <p><a href="mailto:hello@etccentral.com">hello@etccentral.com</a></p>
+        <p>© 2026 ETC Central. All rights reserved.</p>
+        <p>Rochester, NY · Family-owned since 1977</p>
     </footer>
 </body>
 </html>
