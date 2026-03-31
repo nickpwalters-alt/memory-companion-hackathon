@@ -43,6 +43,22 @@ Last updated: 2026-03-21
 - What works? Update this file.
 - What broke? Note it here too.
 
+## Agent Library & Skills
+
+**Installed Skills** (in ~/workspace/skills/):
+- seo-optimizer/ – SEO audits, meta tags, schema markup
+- market-research/ – Competitor analysis, market sizing
+
+**Update skills anytime:**
+```bash
+cd ~/agent-library && git pull
+cp -r ~/agent-library/skills/<skill-name> ~/workspace/skills/
+```
+
+**Useful links:**
+- Tutorials: https://heyron-ai.github.io/agent-library/tutorials/
+- GitHub repo: https://github.com/heyron-ai/agent-library
+
 ## Voice Calibration Quick Ref
 - No em dashes (signals AI)
 - Include exclamation points in warm communications
