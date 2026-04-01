@@ -80,3 +80,4 @@ Alert via: Reply to the heartbeat with the specific issues found.
 
 ## State Tracking
 Use memory/heartbeat-state.json to track last check times and avoid duplicate alerts.
+6am EST daily briefing to Notion
