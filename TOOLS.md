@@ -66,3 +66,8 @@ cp -r ~/agent-library/skills/<skill-name> ~/workspace/skills/
 - Use "ie." and "etc." naturally
 - Cut for succinctness
 - Never "Best/Best wishes" — use "Thanks" or "Thank you"
+## Google Calendar
+- Credentials: ~/workspace/google-calendar-credentials.json
+- User email: dmbwalters2010@gmail.com
+- Use this email as calendarId for all operations
+

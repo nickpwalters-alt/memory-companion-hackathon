@@ -13,6 +13,12 @@ This file stores curated long-term memories for continuity across sessions.
 - No em dashes
 - Prefers gradual building over big launches
 
+## Calendar Setup (April 2, 2026)
+- Service account: buddy-55@rosy-cooler-492112-v3.iam.gserviceaccount.com
+- User email: dmbwalters2010@gmail.com
+- Credentials saved to: google-calendar-credentials.json
+- Connected and tested (Nelly's Lunch event)
+
 ## Active Projects
 - **FLX ETC** - Priority build (Finger Lakes decals/stickers, Etsy POD) - user wants autonomous completion
 - **ADK ETC** - Follows FLX template (Adirondacks region)
