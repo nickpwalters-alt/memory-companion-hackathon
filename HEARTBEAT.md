@@ -59,7 +59,10 @@ Purpose: Let user know when web-dependent tasks won't work before they start the
 ## How Often
 Once per day, morning (pick ~8-9 AM based on last check time).
 
-### 5. Backup & Sync Health Check
+### 5. AgentMail Inbox Check
+Check heybuddy@agentmail.to for new newsletters/emails relevant to business intelligence. Flag any significant news for immediate attention.
+
+### 6. Backup & Sync Health Check
 Run `/root/.openclaw/workspace/scripts/sync-health-check.sh` to verify:
 - GitHub sync status (uncommitted changes, last push time)
 - Notion API connectivity

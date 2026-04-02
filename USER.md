@@ -43,6 +43,7 @@
 ## Personal
 - Dog lover
 - Has two Rhodesian Ridgeback mixes
+- Timezone: Eastern Time (EST), UTC-5
 
 ## Working Preferences
 - Start slow, build gradually
