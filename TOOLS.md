@@ -71,3 +71,21 @@ cp -r ~/agent-library/skills/<skill-name> ~/workspace/skills/
 - User email: dmbwalters2010@gmail.com
 - Use this email as calendarId for all operations
 
+**Quick create event:**
+```python
+from google.oauth2 import service_account
+from googleapiclient.discovery import build
+
+creds = service_account.Credentials.from_service_account_file(
+    '/root/.openclaw/workspace/google-calendar-credentials.json',
+    scopes=['https://www.googleapis.com/auth/calendar'])
+service = build('calendar', 'v3', credentials=creds)
+
+event = {
+    'summary': 'Event Title',
+    'start': {'dateTime': '2026-04-03T19:00:00', 'timeZone': 'America/New_York'},
+    'end': {'dateTime': '2026-04-03T20:00:00', 'timeZone': 'America/New_York'},
+}
+service.events().insert(calendarId='dmbwalters2010@gmail.com', body=event).execute()
+```
+
