@@ -1,5 +1,5 @@
 #!/bin/bash
-# Daemon that runs daily briefing at 7am EST (12:00 UTC)
+# Daemon that runs daily briefing, SEO research, and health checks at 7am EST (12:00 UTC)
 
 BOT="/root/.openclaw/workspace"
 LOG="$BOT/memory/cron.log"
@@ -10,14 +10,16 @@ while true; do
     
     # Run at 12:00 UTC (7am EST)
     if [ "$CURRENT_UTC" = "1200" ]; then
-        echo "$(date) - Running daily briefing & SEO cron" >> $LOG
+        echo "$(date) - Running daily briefing, SEO, and health check" >> $LOG
         
-        # Generate briefing if not exists
-        if [ ! -f "$BOT/briefings/$TODAY.md" ]; then
-            echo "$(date) - Generating new briefing" >> $LOG
-            # Would trigger briefing generation here
-            # For now just log
-        fi
+        # Generate and send briefing
+        echo "$(date) - Generating and sending briefing" >> $LOG
+        bash "$BOT/scripts/briefing-to-notion.sh" >> $LOG 2>&1
+        
+        # Run health check
+        echo "$(date) - Running health checks" >> $LOG
+        bash "$BOT/scripts/sync-health-check.sh" >> $LOG 2>&1
+        bash "$BOT/health-check.sh" >> $LOG 2>&1
         
         # SEO research - search trends
         echo "$(date) - Running SEO research" >> $LOG
