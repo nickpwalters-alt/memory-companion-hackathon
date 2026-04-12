@@ -13,7 +13,7 @@ def send_via_agentmail(to_email, subject, body):
         return False
     
     from_inbox = "heybuddy@agentmail.to"
-    url = "https://api.agentmail.io/v1/inboxes/messages/send"
+    url = "https://api.agentmail.to/v0/inboxes/messages/send"
     
     payload = json.dumps({
         "from": from_inbox,
