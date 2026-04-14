@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Claim Your Camp Listing – Camps ROC</title>
+  <style>
+    :root {
+      --primary: #2d7a4f;
+      --primary-dark: #1f5a38;
+      --bg: #f8f9f5;
+      --text: #333;
+      --text-light: #666;
+      --white: #fff;
+      --shadow: 0 2px 8px rgba(0,0,0,0.08);
+      --radius: 12px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; padding: 2rem; }
+    .container { max-width: 600px; margin: 0 auto; }
+    h1 { color: var(--primary); margin-bottom: 1rem; }
+    p { margin-bottom: 1.5rem; color: var(--text-light); }
+    .form-card { background: var(--white); padding: 2rem; border-radius: var(--radius); box-shadow: var(--shadow); }
+    label { display: block; margin-bottom: 0.5rem; font-weight: 600; }
+    input, select { width: 100%; padding: 0.75rem; margin-bottom: 1rem; border: 1px solid #ddd; border-radius: 8px; font-size: 1rem; }
+    button { background: var(--primary); color: var(--white); border: none; padding: 1rem 2rem; border-radius: 8px; font-size: 1rem; cursor: pointer; width: 100%; }
+    button:hover { background: var(--primary-dark); }
+    .note { font-size: 0.9rem; color: var(--text-light); margin-top: 1rem; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Claim Your Camp Listing</h1>
+    <p>Own your camp's profile on CampsROC. Verified listings get a <strong>checkmark</strong> and can upgrade to a featured placement.</p>
+    
+    <div class="form-card">
+      <form action="https://docs.google.com/forms/d/e/YOUR_FORM_ID/formResponse" method="POST" target="_blank">
+        
+        <label for="camp_name">Camp Name</label>
+        <input type="text" id="camp_name" name="entry.123456789" placeholder="e.g., Camp Sunshine" required>
+        
+        <label for="contact_name">Contact Name</label>
+        <input type="text" id="contact_name" name="entry.234567890" placeholder="Your name" required>
+        
+        <label for="email">Email Address</label>
+        <input type="email" id="email" name="entry.345678901" placeholder="you@example.com" required>
+        
+        <label for="website">Camp Website (optional)</label>
+        <input type="url" id="website" name="entry.456789012" placeholder="https://...">
+        
+        <button type="submit">Submit Request</button>
+      </form>
+      <p class="note">After submitting, we'll verify your camp and send next steps via email.</p>
+    </div>
+  </div>
+</body>
+</html>
