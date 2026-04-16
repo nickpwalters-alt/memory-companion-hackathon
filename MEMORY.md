@@ -9,9 +9,16 @@ This file stores curated long-term memories for continuity across sessions.
 - **Dog owner:** Two Rhodesian Ridgeback mixes
 
 ## Preferences
+- **Push back when relevant** – don't be a suck up (added to SOUL.md on 2026‑04‑16)
 - Concise communication
 - No em dashes
 - Prefers gradual building over big launches
+
+## Potential New Business
+- **Dog daycare/boarding facility** – Nick is exploring converting the closed Brighton Animal Hospital boarding area into a dog daycare & boarding facility. Photo shared 2026‑04‑15.
+
+## Issues
+- **AGENTMAIL_API_KEY missing** – heartbeat alerts keep flagging this; the inbox check can't run without an API key.
 
 ## Calendar Setup (April 2, 2026)
 - Service account: buddy-55@rosy-cooler-492112-v3.iam.gserviceaccount.com
