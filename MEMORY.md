@@ -43,6 +43,40 @@ This file stores curated long-term memories for continuity across sessions.
   - Contact (etccentral.com/contact/) - ID 26
 - **Need:** Images for product lines, contact form plugin
 
+## Nick's AI Tools & Subscriptions
+- **loveable.ai** - Paid subscription (purchased for a project that didn't pan out)
+- **ChatGPT** - Uses it (mentioned in conversation)
+- **Claude** - Also uses
+- **OpenClaw/Buddy** - This assistant (me)
+- **Playground AI** - Image generation
+- **Adobe Creative Cloud** - Design suite
+- **Firefly** - Adobe's AI image tool
+- **Wispr Flow** - AI writing tool
+- **Whisper Memos** - Voice-to-text
+
+## Nick's Platforms & Tools
+- **GoDaddy** - Domain/hosting
+- **Routable** - Financial operations
+- **Zenfolio** - Photo hosting/selling
+- **Etsy** - E-commerce for pins/merch
+- **Shopify** - E-commerce
+- **eBay** - Resale platform
+- **Printify** - Print-on-demand
+- **Rollo Printer** - Label printing
+- **Pirate Ship** - Shipping labels
+- **Ipostal** - Virtual address for The Pin Place
+- **MXRoute** - Email hosting service
+- **Buffer** - Social media scheduling
+- **Canvas** - Design tool
+- **Discord** - Messaging
+- **Telegram** - Messaging
+- **Meta Business Suite** - Facebook/Instagram management
+- **Tap Stitch** - Print-on-demand service (like Printify)
+- **Apify** - Web automation
+- **GitHub** - Code hosting
+- **Google Drive/Docs/etc** - Google workspace
+- **Spotify** - Music
+
 ## Learned
 - Free design service is key differentiator for The Pin Place
 - Quilt clubs are strongest repeat customer base

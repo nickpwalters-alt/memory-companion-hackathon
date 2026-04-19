@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "updatedAt": "2026-04-18T18:31:40.825Z",
+  "entries": {
+    "memory:memory/2026-04-16.md:1:15": {
+      "key": "memory:memory/2026-04-16.md:1:15",
+      "path": "memory/2026-04-16.md",
+      "startLine": 1,
+      "endLine": 15,
+      "source": "memory",
+      "snippet": "# 2026-04-16 ## Session Notes - **New business opportunity:** Brighton Animal Hospital boarding facility (closed) could be converted to a dog daycare/boarding facility. Nick saw a photo and thinks it's an opportunity. - **SOUL.md update:** Added \"Push back where relevant — don't be a suck up.\" We're now encouraged to have opinions and push back when needed. - **Heartbeat checks:** Repeatedly flagged missing `AGENTMAIL_API_KEY`. The daily heartbeat keeps alerting that the AgentMail inbox check can't run without an API key. This needs to be resolved for the heartbeat to pass cleanly. - **User preferences:** Nick wants concise communication, no em dashes. Prefers we work autonomously on ta",
+      "recallCount": 1,
+      "dailyCount": 0,
+      "groundedCount": 0,
+      "totalScore": 1,
+      "maxScore": 1,
+      "firstRecalledAt": "2026-04-18T18:31:40.825Z",
+      "lastRecalledAt": "2026-04-18T18:31:40.825Z",
+      "queryHashes": [
+        "e3f15066529a"
+      ],
+      "recallDays": [
+        "2026-04-18"
+      ],
+      "conceptTags": [
+        "daycare/boarding",
+        "soul.md",
+        "agentmail-api-key",
+        "new",
+        "business",
+        "opportunity",
+        "brighton",
+        "animal"
+      ]
+    }
+  }
+}

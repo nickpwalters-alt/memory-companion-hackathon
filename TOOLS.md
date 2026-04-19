@@ -66,7 +66,17 @@ cp -r ~/agent-library/skills/<skill-name> ~/workspace/skills/
 - Use "ie." and "etc." naturally
 - Cut for succinctness
 - Never "Best/Best wishes" — use "Thanks" or "Thank you"
-## Google Calendar
+## Available APIs (I have access to these)
+
+**AgentMail**
+- Inbox: heybuddy@agentmail.to
+- API key: Bearer token available (am_us_...)
+- Use curl or direct HTTP to send/receive emails
+- Examples:
+  - Send: POST to https://api.agentmail.to/v0/inboxes/heybuddy@agentmail.to/messages/send
+  - Receive: GET https://api.agentmail.to/v0/inboxes/heybuddy@agentmail.to/messages
+
+**Google Calendar**
 - Credentials: ~/workspace/google-calendar-credentials.json
 - User email: dmbwalters2010@gmail.com
 - Use this email as calendarId for all operations

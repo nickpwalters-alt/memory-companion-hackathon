@@ -60,7 +60,13 @@ Purpose: Let user know when web-dependent tasks won't work before they start the
 Once per day, morning (pick ~8-9 AM based on last check time).
 
 ### 5. AgentMail Inbox Check
-Check heybuddy@agentmail.to for new newsletters/emails relevant to business intelligence. Flag any significant news for immediate attention.
+Check heybuddy@agentmail.to for new emails:
+- Use AgentMail API: GET https://api.agentmail.to/v0/inboxes/heybuddy@agentmail.to/messages?limit=10
+- Filter for received messages (labels include "received")
+- Flag any business-relevant emails (e.g., supplier quotes, orders, newsletters) for review.
+
+Alert if: New messages from suppliers or potential leads (not just newsletters).
+Skip alert if: Only newsletters or low-priority mail.
 
 ### 6. Backup & Sync Health Check
 Run `/root/.openclaw/workspace/scripts/sync-health-check.sh` to verify:
