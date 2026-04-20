@@ -42,13 +42,13 @@ if echo "$weather" | grep -qiE "snow|storm|thunder|blizzard"; then
 fi
 
 # 3. Self health check (Buddy self-check)
-if ! /root/.openclaw/workspace/health-check.sh > /dev/null 2>&1; then
+if ! /home/openclaw/.openclaw/workspace/health-check.sh > /dev/null 2>&1; then
     echo "WARNING: Self health check failed"
     ALERT=1
 fi
 
 # 4. Sync health check
-if ! /root/.openclaw/workspace/scripts/sync-health-check.sh > /dev/null 2>&1; then
+if ! /home/openclaw/.openclaw/workspace/scripts/sync-health-check.sh > /dev/null 2>&1; then
     echo "WARNING: Sync health check failed"
     ALERT=1
 fi

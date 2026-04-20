@@ -6,7 +6,18 @@
 
 ---
 
-## 1. Market & Economic Snapshot
+## 1. Email Inbox Summary
+
+**New unread messages:**
+- [List any new business-relevant emails received in the past 24 hours]
+- [Flag any supplier quotes, orders, or leads]
+
+**Action items:**
+- [Any emails requiring follow-up]
+
+---
+
+## 2. Market & Economic Snapshot
 
 **Headlines:**
 - [Key market movements, indices performance]

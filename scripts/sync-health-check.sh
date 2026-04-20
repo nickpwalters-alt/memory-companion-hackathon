@@ -2,7 +2,7 @@
 # Health check for backup/sync systems
 # Returns JSON status for heartbeat
 
-WORKSPACE="/root/.openclaw/workspace"
+WORKSPACE="/home/openclaw/.openclaw/workspace"
 ENV_FILE="$WORKSPACE/.env"
 RESULT="{"
 
