@@ -1,0 +1,6 @@
+{
+  "from": "heybuddy@agentmail.to",
+  "to": "nickpwalters@gmail.com",
+  "subject": "Daily Strategic Briefing – 2026-04-23",
+  "text": "$(cat /home/openclaw/.openclaw/workspace/briefings/2026-04-23.md | sed 's/"/\\"/g')"
+}

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-04-18T18:31:40.825Z",
+  "updatedAt": "2026-04-23T01:51:28.670Z",
   "entries": {
     "memory:memory/2026-04-16.md:1:15": {
       "key": "memory:memory/2026-04-16.md:1:15",
@@ -9,18 +9,20 @@
       "endLine": 15,
       "source": "memory",
       "snippet": "# 2026-04-16 ## Session Notes - **New business opportunity:** Brighton Animal Hospital boarding facility (closed) could be converted to a dog daycare/boarding facility. Nick saw a photo and thinks it's an opportunity. - **SOUL.md update:** Added \"Push back where relevant — don't be a suck up.\" We're now encouraged to have opinions and push back when needed. - **Heartbeat checks:** Repeatedly flagged missing `AGENTMAIL_API_KEY`. The daily heartbeat keeps alerting that the AgentMail inbox check can't run without an API key. This needs to be resolved for the heartbeat to pass cleanly. - **User preferences:** Nick wants concise communication, no em dashes. Prefers we work autonomously on ta",
-      "recallCount": 1,
+      "recallCount": 2,
       "dailyCount": 0,
       "groundedCount": 0,
-      "totalScore": 1,
+      "totalScore": 2,
       "maxScore": 1,
       "firstRecalledAt": "2026-04-18T18:31:40.825Z",
-      "lastRecalledAt": "2026-04-18T18:31:40.825Z",
+      "lastRecalledAt": "2026-04-23T01:35:48.831Z",
       "queryHashes": [
-        "e3f15066529a"
+        "e3f15066529a",
+        "626666369489"
       ],
       "recallDays": [
-        "2026-04-18"
+        "2026-04-18",
+        "2026-04-23"
       ],
       "conceptTags": [
         "daycare/boarding",
@@ -31,6 +33,99 @@
         "opportunity",
         "brighton",
         "animal"
+      ]
+    },
+    "memory:memory/2026-04-02.md:1:9": {
+      "key": "memory:memory/2026-04-02.md:1:9",
+      "path": "memory/2026-04-02.md",
+      "startLine": 1,
+      "endLine": 9,
+      "source": "memory",
+      "snippet": "# 2026-04-02 ## Session Notes - User asked about self-portrait image generator prompt - Generated image of Buddy (Rhodesian Ridgeback AI representation) - Set up daily briefing cron job for 6am ET via Telegram - Added AgentMail skill and set up email delivery for briefing - Configured cron to also send to nickpwalters@gmail.com",
+      "recallCount": 1,
+      "dailyCount": 0,
+      "groundedCount": 0,
+      "totalScore": 1,
+      "maxScore": 1,
+      "firstRecalledAt": "2026-04-23T01:35:48.831Z",
+      "lastRecalledAt": "2026-04-23T01:35:48.831Z",
+      "queryHashes": [
+        "626666369489"
+      ],
+      "recallDays": [
+        "2026-04-23"
+      ],
+      "conceptTags": [
+        "self-portrait",
+        "gmail.com",
+        "user",
+        "asked",
+        "self",
+        "portrait",
+        "image",
+        "generator"
+      ]
+    },
+    "memory:memory/2026-04-05.md:1:10": {
+      "key": "memory:memory/2026-04-05.md:1:10",
+      "path": "memory/2026-04-05.md",
+      "startLine": 1,
+      "endLine": 10,
+      "source": "memory",
+      "snippet": "# 2026-04-05 - Heartbeat run at 23:15 UTC. - All website checks passed (thepinplace.com, rocmafia.com, nickwalters.com, campsroc.com). - Weather in Rochester: Overcast, 5°C, wind 29 km/h, no severe alerts. - Self‑health: core files readable, workspace writeable, memory dir intact. - Web search test succeeded. - Sync & backup health OK. - No new AgentMail messages detected.",
+      "recallCount": 1,
+      "dailyCount": 0,
+      "groundedCount": 0,
+      "totalScore": 1,
+      "maxScore": 1,
+      "firstRecalledAt": "2026-04-23T01:35:48.831Z",
+      "lastRecalledAt": "2026-04-23T01:35:48.831Z",
+      "queryHashes": [
+        "626666369489"
+      ],
+      "recallDays": [
+        "2026-04-23"
+      ],
+      "conceptTags": [
+        "backup",
+        "thepinplace.com",
+        "rocmafia.com",
+        "nickwalters.com",
+        "campsroc.com",
+        "km/h",
+        "heartbeat",
+        "run"
+      ]
+    },
+    "memory:memory/2026-03-14.md:1:30": {
+      "key": "memory:memory/2026-03-14.md:1:30",
+      "path": "memory/2026-03-14.md",
+      "startLine": 1,
+      "endLine": 30,
+      "source": "memory",
+      "snippet": "# Memory Log - March 14, 2026 ## Book Revisions - Permission to Lead - Completed revision pass on Chapter 1: Added hook paragraph and explicit promise statement - Added checkpoint asides to Chapters 4-9 for skimming readers - Created EMPIRE-MODE-DIAGNOSTIC.md with 10 diagnostic questions - All changes committed and pushed to GitHub - User requested TTS audio of Chapter 1; delivered in two parts successfully ## Daily Strategic Briefing - Generated and delivered morning briefing at 11:11 AM UTC - Market snapshot: S&P 500 down 1.6% this week, first 3-week losing streak in a year - Noted overdue tasks: Pin Place supplier pricing, FLX ETC designs due tomorrow ## Social Media Strategy Discussio",
+      "recallCount": 1,
+      "dailyCount": 0,
+      "groundedCount": 0,
+      "totalScore": 1,
+      "maxScore": 1,
+      "firstRecalledAt": "2026-04-23T01:51:28.670Z",
+      "lastRecalledAt": "2026-04-23T01:51:28.670Z",
+      "queryHashes": [
+        "86a8cd65e6ba"
+      ],
+      "recallDays": [
+        "2026-04-23"
+      ],
+      "conceptTags": [
+        "4-9",
+        "empire-mode-diagnostic.md",
+        "1.6",
+        "3-week",
+        "log",
+        "march",
+        "book",
+        "revisions"
       ]
     }
   }

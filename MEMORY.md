@@ -93,6 +93,14 @@ This file stores curated long-term memories for continuity across sessions.
 - **The Pin Place Page ID:** 325c0262-1399-80c5-91b8-e1ed177c92fc
 - **Connected:** March 16, 2026
 
+## Gorge Amphitheater Trip (September 3-7, 2026)
+- **RV Rental:** Renting an RV without a generator; need separate generator rental
+- **Options Found:**
+  - RV rental companies with generator add-ons: Squatch RV (888-696-5585), rvrentalwa.com
+  - Standalone generator rental: FriendWithA (Seattle, ~$150/day), Power Plus (Auburn, 206-858-0609), Aurora Rents (Shoreline)
+- **Decision:** Renting is smarter since they're flying and won't keep the generator
+- **Buy vs Rent Math:** Buy ~$800-1000, rent ~$150-200/day, break-even ~5-6 days
+
 ## Book Project: Permission to Lead
 - **Location:** `/root/.openclaw/workspace/book-permission-to-lead/`
 - **Repository:** GitHub (buddyfiles repo)
